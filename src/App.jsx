@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import {
   Bookmark,
+  Download,
   ExternalLink,
   Grid,
   Heart,
@@ -35,10 +36,34 @@ export default function App() {
   const [isBagOpen, setIsBagOpen] = useState(false);
   const [selectedSize, setSelectedSize] = useState({});
   const [toast, setToast] = useState(null);
+  const [installPrompt, setInstallPrompt] = useState(null);
+  const [isStandalone, setIsStandalone] = useState(false);
 
   useEffect(() => {
     localStorage.setItem('atelier_saved', JSON.stringify(savedIds));
   }, [savedIds]);
+
+  useEffect(() => {
+    const standalone =
+      window.matchMedia('(display-mode: standalone)').matches ||
+      window.navigator.standalone === true;
+    setIsStandalone(standalone);
+
+    const onBeforeInstall = (e) => {
+      e.preventDefault();
+      setInstallPrompt(e);
+    };
+    const onAppInstalled = () => {
+      setInstallPrompt(null);
+      setIsStandalone(true);
+    };
+    window.addEventListener('beforeinstallprompt', onBeforeInstall);
+    window.addEventListener('appinstalled', onAppInstalled);
+    return () => {
+      window.removeEventListener('beforeinstallprompt', onBeforeInstall);
+      window.removeEventListener('appinstalled', onAppInstalled);
+    };
+  }, []);
 
   const showToast = useCallback((msg) => {
     setToast(msg);
@@ -146,6 +171,18 @@ export default function App() {
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [view, isBagOpen, activeCard, handleSwipe, handleUndo]);
 
+  const handleInstallApp = async () => {
+    if (installPrompt) {
+      installPrompt.prompt();
+      const { outcome } = await installPrompt.userChoice;
+      if (outcome === 'accepted') {
+        setInstallPrompt(null);
+      }
+    } else {
+      showToast('Use your browser menu: Share → Add to Home Screen or Install App');
+    }
+  };
+
   return (
     <div className="app-shell">
       <header className="topbar">
@@ -200,6 +237,19 @@ export default function App() {
               Brand Cart
               {savedItems.length > 0 && <span className="count-badge">{savedItems.length}</span>}
             </button>
+            {!isStandalone && (
+              <button
+                type="button"
+                id="install-pwa-btn"
+                className="nav-tab"
+                style={{ background: 'var(--accent)', color: '#fdfbf7' }}
+                onClick={handleInstallApp}
+                title="Download & install ATELIER NORD app"
+              >
+                <Download size={14} />
+                Install
+              </button>
+            )}
           </nav>
         </div>
       </header>
