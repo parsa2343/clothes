@@ -7,15 +7,17 @@ import {
   Heart,
   Layers,
   MapPin,
+  Plus,
   RotateCcw,
   ShoppingBag,
   Shuffle,
   Trash2,
   X,
 } from 'lucide-react';
-import { BRANDS, CATALOG, CATEGORIES, PRICE_CAPS, STYLES } from './data/catalog';
+import { CATALOG, CATEGORIES, PRICE_CAPS, STYLES } from './data/catalog';
 import SwipeCard from './components/SwipeCard';
 import BagDrawer from './components/BagDrawer';
+import DiscoverModal from './components/DiscoverModal';
 
 export default function App() {
   const [view, setView] = useState('swipe'); // 'swipe' | 'saved' | 'catalog'
@@ -26,6 +28,16 @@ export default function App() {
   const [canadianOnly, setCanadianOnly] = useState(false);
   const [catalogLimit, setCatalogLimit] = useState(24);
   const [shuffleTick, setShuffleTick] = useState(0);
+
+  const [liveItems, setLiveItems] = useState([]);
+  const [customItems, setCustomItems] = useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem('atelier_custom_items') || '[]');
+    } catch {
+      return [];
+    }
+  });
+  const [isDiscoverOpen, setIsDiscoverOpen] = useState(false);
 
   const [savedIds, setSavedIds] = useState(() => {
     try {
@@ -42,6 +54,21 @@ export default function App() {
   const [toast, setToast] = useState(null);
   const [installPrompt, setInstallPrompt] = useState(null);
   const [isStandalone, setIsStandalone] = useState(false);
+
+  useEffect(() => {
+    localStorage.setItem('atelier_custom_items', JSON.stringify(customItems));
+  }, [customItems]);
+
+  useEffect(() => {
+    fetch(`${import.meta.env.BASE_URL}live-catalog.json`)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data && Array.isArray(data.items)) {
+          setLiveItems(data.items);
+        }
+      })
+      .catch(() => {});
+  }, []);
 
   useEffect(() => {
     localStorage.setItem('atelier_saved', JSON.stringify(savedIds));
@@ -74,9 +101,23 @@ export default function App() {
     setTimeout(() => setToast(null), 2200);
   }, []);
 
-  // Filtered catalog (prioritizing Canadian brands first)
+  const allCatalog = useMemo(() => {
+    const merged = [...customItems, ...liveItems, ...CATALOG];
+    const seenIds = new Set();
+    return merged.filter((item) => {
+      if (seenIds.has(item.id)) return false;
+      seenIds.add(item.id);
+      return true;
+    });
+  }, [customItems, liveItems]);
+
+  const brandsList = useMemo(() => {
+    return ['All', ...Array.from(new Set(allCatalog.map((i) => i.brand)))];
+  }, [allCatalog]);
+
+  // Filtered catalog (prioritizing live items and Canadian brands first)
   const filteredCatalog = useMemo(() => {
-    const base = CATALOG.filter((item) => {
+    const base = allCatalog.filter((item) => {
       if (category !== 'All' && item.category !== category) return false;
       if (styleFilter !== 'All' && !item.styles.includes(styleFilter)) return false;
       if (brandFilter !== 'All' && item.brand !== brandFilter) return false;
@@ -86,7 +127,11 @@ export default function App() {
     });
 
     if (shuffleTick === 0) {
-      return base.sort((a, b) => Number(b.isCanadian) - Number(a.isCanadian));
+      return base.sort(
+        (a, b) =>
+          Number(Boolean(b.isLive)) - Number(Boolean(a.isLive)) ||
+          Number(b.isCanadian) - Number(a.isCanadian)
+      );
     }
     const copy = [...base];
     for (let i = copy.length - 1; i > 0; i--) {
@@ -94,7 +139,7 @@ export default function App() {
       [copy[i], copy[j]] = [copy[j], copy[i]];
     }
     return copy;
-  }, [category, styleFilter, brandFilter, maxPrice, canadianOnly, shuffleTick]);
+  }, [allCatalog, category, styleFilter, brandFilter, maxPrice, canadianOnly, shuffleTick]);
 
   const swipeDeck = useMemo(() => {
     const seen = new Set([...savedIds, ...passedIds]);
@@ -105,8 +150,8 @@ export default function App() {
   const nextCard = swipeDeck[1] || null;
 
   const savedItems = useMemo(() => {
-    return CATALOG.filter((item) => savedIds.includes(item.id));
-  }, [savedIds]);
+    return allCatalog.filter((item) => savedIds.includes(item.id));
+  }, [allCatalog, savedIds]);
 
   // Group saved items by brand for the Saved view
   const savedByBrand = useMemo(() => {
@@ -312,12 +357,22 @@ export default function App() {
                   setCatalogLimit(24);
                 }}
               >
-                {BRANDS.map((b) => (
+                {brandsList.map((b) => (
                   <option key={b} value={b}>
                     {b === 'All' ? 'All Brands' : b}
                   </option>
                 ))}
               </select>
+
+              <button
+                type="button"
+                id="open-discover-btn"
+                className="chip"
+                style={{ borderColor: 'var(--accent)', color: 'var(--accent)', display: 'inline-flex', alignItems: 'center', gap: 4 }}
+                onClick={() => setIsDiscoverOpen(true)}
+              >
+                <Plus size={12} /> Add Brand
+              </button>
 
               <select
                 id="filter-style-select"
@@ -447,16 +502,19 @@ export default function App() {
                 <div className="empty-state">
                   <h2>You&apos;ve seen this selection</h2>
                   <p style={{ color: 'var(--ink-muted)', fontSize: '0.9rem' }}>
-                    Adjust your filters above or reset passed pieces to keep swiping. You have{' '}
+                    Discover &amp; pull in new niche brands or revisit passed pieces to keep swiping. You have{' '}
                     <strong>{savedItems.length}</strong> saved pieces across{' '}
                     <strong>{savedByBrand.length}</strong> brands.
                   </p>
-                  <div style={{ display: 'flex', gap: '10px', marginTop: '8px' }}>
-                    <button type="button" className="btn-outline" onClick={handleResetDeck}>
-                      Reset Passed
+                  <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '10px', marginTop: '8px' }}>
+                    <button type="button" className="btn-primary" style={{ width: 'auto' }} onClick={() => setIsDiscoverOpen(true)}>
+                      <Plus size={15} /> Add More Brands
                     </button>
-                    <button type="button" className="btn-primary" onClick={() => setView('saved')}>
-                      View Saved ({savedItems.length})
+                    <button type="button" className="btn-outline" style={{ width: 'auto' }} onClick={handleResetDeck}>
+                      Revisit Passed
+                    </button>
+                    <button type="button" className="btn-outline" style={{ width: 'auto' }} onClick={() => setView('saved')}>
+                      Saved ({savedItems.length})
                     </button>
                   </div>
                 </div>
@@ -798,6 +856,19 @@ export default function App() {
         getSizeForItem={getSizeForItem}
         onRemoveSaved={(id) => setSavedIds((prev) => prev.filter((x) => x !== id))}
         onClearSaved={() => setSavedIds([])}
+      />
+
+      <DiscoverModal
+        isOpen={isDiscoverOpen}
+        onClose={() => setIsDiscoverOpen(false)}
+        addedBrands={Array.from(new Set(customItems.map((i) => i.brand)))}
+        onAddItems={(brand, newItems) => {
+          setCustomItems((prev) => {
+            const withoutOld = prev.filter((i) => i.brand !== brand);
+            return [...newItems, ...withoutOld];
+          });
+          showToast(`Added ${newItems.length} pieces from ${brand}`);
+        }}
       />
 
       {toast && (

@@ -1,0 +1,122 @@
+[
+  {
+    "brand": "ANIÁN",
+    "domain": "anianmfg.com",
+    "origin": "Victoria, BC",
+    "isCanadian": true,
+    "currency": "CAD",
+    "styles": ["Workwear", "Minimalist", "Smart Casual"]
+  },
+  {
+    "brand": "18 Waits",
+    "domain": "18waits.com",
+    "origin": "Toronto, ON",
+    "isCanadian": true,
+    "currency": "CAD",
+    "styles": ["Eclectic Grandpa", "Vintage", "Dark Academia"]
+  },
+  {
+    "brand": "Outclass",
+    "domain": "outclass.ca",
+    "origin": "Toronto, ON",
+    "isCanadian": true,
+    "currency": "CAD",
+    "styles": ["Smart Casual", "Dark Academia", "Minimalist"]
+  },
+  {
+    "brand": "Naked & Famous Denim",
+    "domain": "nakedandfamousdenim.com",
+    "origin": "Montreal, QC",
+    "isCanadian": true,
+    "currency": "USD",
+    "styles": ["Workwear", "Downtown Boy", "Vintage"]
+  },
+  {
+    "brand": "Kotn",
+    "domain": "kotn.com",
+    "origin": "Toronto, ON",
+    "isCanadian": true,
+    "currency": "CAD",
+    "styles": ["Minimalist", "Smart Casual", "Downtown Boy"]
+  },
+  {
+    "brand": "Muttonhead",
+    "domain": "www.muttonheadstore.com",
+    "origin": "Toronto, ON",
+    "isCanadian": true,
+    "currency": "CAD",
+    "styles": ["Workwear", "Minimalist", "Vintage"]
+  },
+  {
+    "brand": "Province of Canada",
+    "domain": "provinceofcanada.com",
+    "origin": "Toronto, ON",
+    "isCanadian": true,
+    "currency": "CAD",
+    "styles": ["Minimalist", "Downtown Boy", "Smart Casual"]
+  },
+  {
+    "brand": "Raised by Wolves",
+    "domain": "raisedbywolves.ca",
+    "origin": "Ottawa / Montreal",
+    "isCanadian": true,
+    "currency": "CAD",
+    "styles": ["Downtown Boy", "Workwear", "Vintage"]
+  },
+  {
+    "brand": "DUER",
+    "domain": "duer.ca",
+    "origin": "Vancouver, BC",
+    "isCanadian": true,
+    "currency": "CAD",
+    "styles": ["Smart Casual", "Workwear", "Minimalist"]
+  },
+  {
+    "brand": "Universal Works",
+    "domain": "universalworks.com",
+    "origin": "Nottingham, UK",
+    "isCanadian": false,
+    "currency": "GBP",
+    "styles": ["Workwear", "Smart Casual", "Eclectic Grandpa"]
+  },
+  {
+    "brand": "Portuguese Flannel",
+    "domain": "www.portugueseflannel.com",
+    "origin": "Porto, Portugal",
+    "isCanadian": false,
+    "currency": "EUR",
+    "styles": ["Vintage", "Dark Academia", "Smart Casual"]
+  },
+  {
+    "brand": "Service Works",
+    "domain": "serviceworks.xyz",
+    "origin": "London, UK",
+    "isCanadian": false,
+    "currency": "GBP",
+    "styles": ["Workwear", "Downtown Boy", "Minimalist"]
+  },
+  {
+    "brand": "Wax London",
+    "domain": "waxlondon.com",
+    "origin": "London, UK",
+    "isCanadian": false,
+    "currency": "GBP",
+    "styles": ["Smart Casual", "Eclectic Grandpa", "Downtown Boy"]
+  },
+  {
+    "brand": "Corridor NYC",
+    "domain": "corridornyc.com",
+    "origin": "New York, NY",
+    "isCanadian": false,
+    "currency": "USD",
+    "styles": ["Eclectic Grandpa", "Downtown Boy", "Workwear"]
+  },
+  {
+    "brand": "Stan Ray",
+    "domain": "www.stanray.com",
+    "origin": "Crockett, TX",
+    "isCanadian": false,
+    "currency": "USD",
+    "styles": ["Workwear", "Downtown Boy", "Vintage"]
+  }
+]
