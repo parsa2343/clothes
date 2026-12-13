@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T16:47:04.161Z",
-  "count": 711,
+  "updatedAt": "2026-12-13T16:54:03.953Z",
+  "count": 802,
   "items": [
     {
       "id": "live-anin-7416405852246",
@@ -1866,31 +1866,6 @@
       "description": "Inspired by breezy coastal escapes, the Havana Shirt is designed for effortless style and comfort. Made from a breathable Brazilian linen fabric, it f",
       "image": "https://cdn.shopify.com/s/files/1/0758/5347/files/SS26_DEL1_ff7695ac-a6b2-45d6-bc15-4dcf786c4fec.jpg?v=1772078608",
       "brandUrl": "https://outclass.ca/products/regatta-havana-shirt",
-      "isLive": true
-    },
-    {
-      "id": "live-outclass-7569187897457",
-      "name": "Deepwater Stripe Classic Shirt",
-      "brand": "Outclass",
-      "origin": "Toronto, ON",
-      "isCanadian": true,
-      "category": "Shirts",
-      "styles": [
-        "Smart Casual",
-        "Dark Academia",
-        "Minimalist"
-      ],
-      "priceCad": 195,
-      "sizes": [
-        "M",
-        "L"
-      ],
-      "defaultSize": "M",
-      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
-      "fabric": "Shirts",
-      "description": "Our Deepwater Stripe Classic Shirt is the kind of piece you'll reach for constantly. Crafted from soft Brazilian herringbone weave cotton with horizon",
-      "image": "https://cdn.shopify.com/s/files/1/0758/5347/files/SS26_DEL1_101.jpg?v=1772059641",
-      "brandUrl": "https://outclass.ca/products/deepwater-stripe-classic-shirt",
       "isLive": true
     },
     {
@@ -17546,6 +17521,2278 @@
       "description": "Unlined 100% heavy weight cotton jacket with relaxed fit, two deep front pockets for easy access and two chest pockets for storing any additional acce",
       "image": "https://cdn.shopify.com/s/files/1/2425/1015/files/COVERALLJACKET_PINK-1_1.jpg?v=1778597663",
       "brandUrl": "https://www.stanray.com/products/stan-ray-coverall-jacket-pink-ss24",
+      "isLive": true
+    },
+    {
+      "id": "live-hinoyatokyo-15567817048299",
+      "name": "UNIVERSAL OVERALL - MOUTON COAT - U2633413",
+      "brand": "Hinoya Tokyo",
+      "origin": "Tokyo, Japan",
+      "isCanadian": false,
+      "category": "Outerwear & Overshirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Eclectic Grandpa"
+      ],
+      "priceCad": 233,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Outerwear",
+      "description": "MOUTON COAT 一着で楽しむ、二つのスタイル。フェイクムートンとボア、 異なる表情を一着で楽しめるリバーシブルコート。表面はヴィンテージライクなフェイクムートン仕様。ほどよい重厚感と上品な雰囲気をまとい、羽織るだけで存在感のあるスタイリングが完成します。裏返せば温かみのあるボアジャケットに。",
+      "image": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/11_943aaf38-7009-467a-a20c-507e54a1fa6e.jpg?v=1795941876",
+      "brandUrl": "https://hinoya.shop/products/u2633413",
+      "isLive": true
+    },
+    {
+      "id": "live-hinoyatokyo-15567933341931",
+      "name": "UNIVERSAL OVERALL - QUILT VEST - U2633524",
+      "brand": "Hinoya Tokyo",
+      "origin": "Tokyo, Japan",
+      "isCanadian": false,
+      "category": "Outerwear & Overshirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Eclectic Grandpa"
+      ],
+      "priceCad": 152,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Vest",
+      "description": "QUILT VEST 軽やかな着心地と暖かさを兼ね備えたUNIVERSAL OVERALLらしいキルトベスト。存在感のあるひょうたんキルトを採用しながらも、 すっきりとしたデザインで幅広いスタイリングに馴染みます。中綿には植物由来の原料を使用した高機能素材「Sorona」を採用。軽量で暖かくムレにく",
+      "image": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/6_5eb9c35f-0ef4-47db-8771-c62af4e69b7e.jpg?v=1795942002",
+      "brandUrl": "https://hinoya.shop/products/u2633524",
+      "isLive": true
+    },
+    {
+      "id": "live-hinoyatokyo-9070264287467",
+      "name": "BURGUS PLUS - Wool CPO Jacket - BP26902",
+      "brand": "Hinoya Tokyo",
+      "origin": "Tokyo, Japan",
+      "isCanadian": false,
+      "category": "Outerwear & Overshirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Eclectic Grandpa"
+      ],
+      "priceCad": 243,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Jacket",
+      "description": "Wool CPO Jacket アメリカ海軍が1950年代に採用していたCPOシャツをアレンジしたジャケット。日本における尾州産のウールメルトンを使用。縮絨加工にて生地を縮めることで、高密度かつ重量感あるメルトンに仕上がっております。リサイクルウールを原毛の段階で染色し、奥行きのある風合いも特徴的。",
+      "image": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/bp26902-2.jpg?v=1795513827",
+      "brandUrl": "https://hinoya.shop/products/bp26902",
+      "isLive": true
+    },
+    {
+      "id": "live-hinoyatokyo-15537681760491",
+      "name": "BURGUS PLUS - Wide Wale Corduroy 2Tuck Trousers - BP26305",
+      "brand": "Hinoya Tokyo",
+      "origin": "Tokyo, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Eclectic Grandpa"
+      ],
+      "priceCad": 293,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Pants & Trousers",
+      "description": "Wide Wale Corduroy 2Tuck Trousers デニムの聖地が岡山であるとするなら、日本におけるコーデュロイの聖地は静岡・磐田です。その昔より静岡県西部に位置する遠州は織物の一大産地。織り、カッティング、毛焼き。上質のコーデュロイには、熟練の職人技の叡智が凝縮されております。大量",
+      "image": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/bp26305-2.jpg?v=1795254919",
+      "brandUrl": "https://hinoya.shop/products/bp26305",
+      "isLive": true
+    },
+    {
+      "id": "live-hinoyatokyo-15481999327467",
+      "name": "SUGAR CANE - Add Human Labor - COTTON SHAGGY CHECK CRAZY WORK SHIRT - SC29797",
+      "brand": "Hinoya Tokyo",
+      "origin": "Tokyo, Japan",
+      "isCanadian": false,
+      "category": "Shirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Eclectic Grandpa"
+      ],
+      "priceCad": 243,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "L/S Shirt",
+      "description": "Add Human Labor COTTON SHAGGY CHECK CRAZY WORK SHIRT オンブレチェックやウインドウペンなど数種類のモノトーン生地で切り替えたワークシャツ。経糸、緯糸に30番双糸を使用しており、両面に起毛をかけているため柔らかく保温性のあるシャツとなっている。 コッ",
+      "image": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/5_1b8c43b6-863a-40aa-8841-aa7577a763a3.jpg?v=1793784149",
+      "brandUrl": "https://hinoya.shop/products/sc29797",
+      "isLive": true
+    },
+    {
+      "id": "live-hinoyatokyo-15476382007531",
+      "name": "SUGAR CANE - TWILL CHECK WORK SHIRT - SC29781",
+      "brand": "Hinoya Tokyo",
+      "origin": "Tokyo, Japan",
+      "isCanadian": false,
+      "category": "Shirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Eclectic Grandpa"
+      ],
+      "priceCad": 223,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "L/S Shirt",
+      "description": "TWILL CHECK WORK SHIRT シュガーケーンが資料として保管するヴィンテージをベースに、2本針巻き縫いの縫製や各部の仕様など、1950～60年代のディテールを再現した王道的なチェックシャツ。こちらは1970年代のヴィンテージワークシャツから起こした美しい王道のチェック。経糸5色×緯糸",
+      "image": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/7_d1b3b377-214a-4581-926c-42f676ed48a7.jpg?v=1793613144",
+      "brandUrl": "https://hinoya.shop/products/sc29781",
+      "isLive": true
+    },
+    {
+      "id": "live-hinoyatokyo-15460314513643",
+      "name": "GENERAL THINGS - L/S Authentic Regular Collar Shirt - AS-01R",
+      "brand": "Hinoya Tokyo",
+      "origin": "Tokyo, Japan",
+      "isCanadian": false,
+      "category": "Shirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Eclectic Grandpa"
+      ],
+      "priceCad": 243,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "L/S Shirt",
+      "description": "L/S Authentic Regular Collar Shirt ポケット無しのシンプルなデザインのシャツ。素材には自然なムラ感のある素朴な糸を使用したオックスフォード生地を採用。 経糸に50番手の糸を2本引き揃え、緯糸には倍以上の太さの10番手の糸を緻密に打ち込んだオックスフォード生地 ふくら",
+      "image": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/as-01r-2.jpg?v=1793096184",
+      "brandUrl": "https://hinoya.shop/products/as-01r",
+      "isLive": true
+    },
+    {
+      "id": "live-hinoyatokyo-8283533672683",
+      "name": "BURGUS PLUS - 11oz. Denim Coverall - 72000-10-01",
+      "brand": "Hinoya Tokyo",
+      "origin": "Tokyo, Japan",
+      "isCanadian": false,
+      "category": "Outerwear & Overshirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Eclectic Grandpa"
+      ],
+      "priceCad": 283,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Down Jacket",
+      "description": "11oz. Denim Coverall 1940年代前後、ワークウェアの黄金期のディティールを取り入れたデニムカバーオール。生地は11ozのピュアインディゴデニム。ムラ感の少ない糸を使うことで、生地目の揃った上品な表情がポイント。左右非対称の胸ポケット、左胸に据えられたウォッチポケット、トリプルス",
+      "image": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/72000-10-01-2_08e50f9f-58c3-41e4-888e-ca3161c53655.jpg?v=1762250544",
+      "brandUrl": "https://hinoya.shop/products/72000-10-01",
+      "isLive": true
+    },
+    {
+      "id": "live-hinoyatokyo-8283547336939",
+      "name": "BURGUS PLUS - 11oz. Black Denim Coverall - 72000-10-04",
+      "brand": "Hinoya Tokyo",
+      "origin": "Tokyo, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Eclectic Grandpa"
+      ],
+      "priceCad": 283,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "google ads 2025SS",
+      "description": "11oz. Black Denim Coverall 1940年代前後、ワークウェアの黄金期のディティールを取り入れたデニムカバーオール。生地は11ozのブラックデニム。ムラ感の少ない糸を使うことで、生地目の揃った上品な表情がポイント。左右非対称の胸ポケット、左胸に据えられたウォッチポケット、トリプ",
+      "image": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/72000-10-04-2.jpg?v=1739613665",
+      "brandUrl": "https://hinoya.shop/products/72000-10-04",
+      "isLive": true
+    },
+    {
+      "id": "live-hinoyatokyo-15455757795563",
+      "name": "WAREHOUSE - Lot 5906 - L/S T-SHIRT - NICKLES - 5906NIC-26",
+      "brand": "Hinoya Tokyo",
+      "origin": "Tokyo, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Eclectic Grandpa"
+      ],
+      "priceCad": 108,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "L/S T-Shirt",
+      "description": "Lot 5906 L/S T-SHIRT \"NICKLES\" 「吊り編み機より希少」といわれる旧式のローゲージ編み機で編まれたウエアハウスの定番ボディです。12番のムラ糸で独特の陰影が出るように編まれたこの生地はシャドウボーダーと呼ばれており、無地でありながらうっすらと横段のようなムラが浮かびます。",
+      "image": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/5_3dc98f5f-d3eb-4435-a21b-eceac328dcae.jpg?v=1793006989",
+      "brandUrl": "https://hinoya.shop/products/5906nic-26",
+      "isLive": true
+    },
+    {
+      "id": "live-hinoyatokyo-15437687619819",
+      "name": "GOLD - HEAVY THERMAL RAGLAN CREW NECK SHIRT - GL69771",
+      "brand": "Hinoya Tokyo",
+      "origin": "Tokyo, Japan",
+      "isCanadian": false,
+      "category": "Knitwear & Sweaters",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Eclectic Grandpa"
+      ],
+      "priceCad": 233,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "L/S T-Shirt",
+      "description": "HEAVY THERMAL RAGLAN CREW NECK SHIRT サーマル素材特有の生地の斜行やねじれ、伸縮を抑えるため、20番手単糸を3本取りで編み上げたヘビーオンスのサーマル素材を使用。定番のラグランスリーブのスウェットシャツはヴィンテージの軍サーマルシャツのディテール同様にフラットシー",
+      "image": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/gl69771-1.jpg?v=1792562689",
+      "brandUrl": "https://hinoya.shop/products/gl69771",
+      "isLive": true
+    },
+    {
+      "id": "live-hinoyatokyo-15428187521259",
+      "name": "BURGUS PLUS - Heavy Weight Striped Long Sleeve T-Shirt - HBP-037BD",
+      "brand": "Hinoya Tokyo",
+      "origin": "Tokyo, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Eclectic Grandpa"
+      ],
+      "priceCad": 137,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "L/S T-Shirt",
+      "description": "Heavy Weight Striped Long Sleeve T-Shirt 太番手の糸を使ったオリジナル生地のヘヴィウェイト ロンT。シルエットはヴィンテージライクなショート丈のボックス型。 一般的なTシャツに使う倍近い太さのムラ糸で編まれたボディ 厚みが強いながらも、しなやかな質感 ショート",
+      "image": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/hbp-037bd-2.jpg?v=1792229903",
+      "brandUrl": "https://hinoya.shop/products/hbp-037bd",
+      "isLive": true
+    },
+    {
+      "id": "live-hinoyatokyo-15405286850795",
+      "name": "TUF-NUT - 10.5oz. DENIM WORK VEST - ONE WASH - TN15988",
+      "brand": "Hinoya Tokyo",
+      "origin": "Tokyo, Japan",
+      "isCanadian": false,
+      "category": "Outerwear & Overshirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Eclectic Grandpa"
+      ],
+      "priceCad": 283,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Vest",
+      "description": "10.5oz. DENIM WORK VEST ONE WASH 10.5oz.のデニムで制作されたワークベスト。中綿入りのため適度な防寒性も備え、重ね着に重宝する一着。フロントポケットのほか、大型の内ポケットを備えている。 【TUF-NUT (Vintage)】 アメリカ西部を中心にワークウェアを",
+      "image": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_24886c78-c5af-4ea3-8058-ae67cc90e8e7.jpg?v=1791539918",
+      "brandUrl": "https://hinoya.shop/products/tn15988",
+      "isLive": true
+    },
+    {
+      "id": "live-hinoyatokyo-15391271256299",
+      "name": "BURGUS PLUS - Relax Indigo Ombre Shirt - BP26507",
+      "brand": "Hinoya Tokyo",
+      "origin": "Tokyo, Japan",
+      "isCanadian": false,
+      "category": "Shirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Eclectic Grandpa"
+      ],
+      "priceCad": 229,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "L/S Shirt",
+      "description": "Relax Indigo Ombre Shirt 羽織のようにゆったりと着られる、リラックスフィットのオンブレチェックシャツ。デニムと同じロープ染色での芯白の糸を使ったオンブレ生地は、洗濯を重ねることで自然な経年変化を楽しめます。起毛をかけていないため、春・秋・冬の3シーズンで活躍するアイテムです。",
+      "image": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/bp26507-3.jpg?v=1791020316",
+      "brandUrl": "https://hinoya.shop/products/bp26507",
+      "isLive": true
+    },
+    {
+      "id": "live-hinoyatokyo-15390969037035",
+      "name": "BURGUS PLUS - FLANNEL SHIRTS - BP26506",
+      "brand": "Hinoya Tokyo",
+      "origin": "Tokyo, Japan",
+      "isCanadian": false,
+      "category": "Shirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Eclectic Grandpa"
+      ],
+      "priceCad": 221,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "L/S Shirt",
+      "description": "FLANNEL SHIRTS 目視できるほどの太番手の糸で織り上げたフランネル生地のシャツ。太番手の糸ならではのざっくりとした質感。軽く裏起毛されているので保温性も確かです。脇の三角マチや2本針の縫製、ペンホルダー付きポケットなど、ワークシャツのディティールがふんだんに盛り込まれております。胸ポケッ",
+      "image": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/bp26506-2_a49d5dd2-ee4f-4d37-a334-ff3365efaba1.jpg?v=1791019970",
+      "brandUrl": "https://hinoya.shop/products/bp26506",
+      "isLive": true
+    },
+    {
+      "id": "live-hinoyatokyo-15378774491371",
+      "name": "REMI RELIEF - 13oz 1954XX DENIM PANTS - RN3037SDR",
+      "brand": "Hinoya Tokyo",
+      "origin": "Tokyo, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Eclectic Grandpa"
+      ],
+      "priceCad": 261,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Jeans",
+      "description": "13oz 1954XX DENIM PANTS 1954年の501XXを忠実に再現した、レミレリーフが提案する新しい501モデル”RRVシリーズ”です。ヴィンテージデニムに見られるドーナツボタンや隠しリベットを取り入れ、サイズ感、生地、縫製に至るまで細部にこだわり、現代的なアレンジを加えず、当時の雰",
+      "image": "https://cdn.shopify.com/s/files/1/0431/6898/9337/files/4_dfcee21c-df51-4ccc-94ca-5bb5b3318319.jpg?v=1790589083",
+      "brandUrl": "https://hinoya.shop/products/rn3037sdr",
+      "isLive": true
+    },
+    {
+      "id": "live-kamakurashirts-15503559688419",
+      "name": "Cotton Flannel Double-Pocket Shirt",
+      "brand": "Kamakura Shirts",
+      "origin": "Tokyo, Japan",
+      "isCanadian": false,
+      "category": "Shirts",
+      "styles": [
+        "Smart Casual",
+        "Dark Academia",
+        "Minimalist"
+      ],
+      "priceCad": 255,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Men Casual",
+      "description": "A premium cotton flannel shirt that brings warmth and comfort to your fall and winter wardrobe. Exceptionally soft to the touch, the fabric gradually ",
+      "image": "https://cdn.shopify.com/s/files/1/0491/0497/8083/files/imgi_42_YR101545.jpg?v=1794898078",
+      "brandUrl": "https://kamakurashirts.com/products/yr1015",
+      "isLive": true
+    },
+    {
+      "id": "live-kamakurashirts-7451954217187",
+      "name": "V Neck Golf Knit",
+      "brand": "Kamakura Shirts",
+      "origin": "Tokyo, Japan",
+      "isCanadian": false,
+      "category": "Knitwear & Sweaters",
+      "styles": [
+        "Smart Casual",
+        "Dark Academia",
+        "Minimalist"
+      ],
+      "priceCad": 221,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Men Knit",
+      "description": "A high-gauge knit made in Japan using ultra-fine 16.5-micron wool (Super 140’s). Carefully selected fine raw wool is knitted into an 18-gauge fabric, ",
+      "image": "https://cdn.shopify.com/s/files/1/0491/0497/8083/files/SC400129M_1.jpg?v=1750129137",
+      "brandUrl": "https://kamakurashirts.com/products/sc4001",
+      "isLive": true
+    },
+    {
+      "id": "live-kamakurashirts-9120327893219",
+      "name": "Casual Button Down Oxford Stripe",
+      "brand": "Kamakura Shirts",
+      "origin": "Tokyo, Japan",
+      "isCanadian": false,
+      "category": "Shirts",
+      "styles": [
+        "Smart Casual",
+        "Dark Academia",
+        "Minimalist"
+      ],
+      "priceCad": 221,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Men Casual",
+      "description": "New Model: Casual Oxford Button-Down Shirt (O.C.B.D.) Created as a new standard to meet the increasingly casual nature of modern business style, this ",
+      "image": "https://cdn.shopify.com/s/files/1/0491/0497/8083/files/PQ101421.jpg?v=1768897446",
+      "brandUrl": "https://kamakurashirts.com/products/pq1014",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15541036876072",
+      "name": "Barns Outfitters Tweed Cotton Flannel Shirt (Pink)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Shirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 228,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Shirt",
+      "description": "BR-26450 Original melange yarn \"Tweed Cotton\" fabric 100% Cotton One Wash Diouble flap chest pockets Resin button opening Locker loop featured on coll",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/barns-matched-dec8-10-b097bc0a-0534-448c-9135-b66e9ab7310b.png?v=1796719068",
+      "brandUrl": "https://www.okayamadenim.com/products/barns-outfitters-tweed-cotton-flannel-shirt-pink",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15540951679272",
+      "name": "Barns Outfitters Tweed Cotton Flannel Shirt (Green)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Shirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 228,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Shirt",
+      "description": "BR-26450 Original melange yarn \"Tweed Cotton\" fabric 100% Cotton One Wash Diouble flap chest pockets Resin button opening Locker loop featured on coll",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/barns-matched-dec8-8-11ade31b-53be-44d0-8ce0-c207ad9e66ad.png?v=1796719068",
+      "brandUrl": "https://www.okayamadenim.com/products/barns-outfitters-tweed-cotton-flannel-shirt-green",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15540940210472",
+      "name": "Barns Outfitters 90's Heavyweight Football Tee (Navy)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 135,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Tops",
+      "description": "BR-26403 NV Original heavyweight 10-count yarn sweat fabric 100% Cotton One Wash 90's American football shirt motif \"Removed label\" stitching construc",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/barns-matched-dec8-4-d8fc05a9-e525-4b5d-acd4-65ff7ee76173.png?v=1796719068",
+      "brandUrl": "https://www.okayamadenim.com/products/barns-outfitters-90s-heavyweight-football-tee-navy",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15541048836392",
+      "name": "Barns Outfitters \"Cozun\" Rivet Crewneck Sweatshirt (Gray)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Knitwear & Sweaters",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 235,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Tops",
+      "description": "BR-26461 GRY Original \"Cozun\" sinker weave fabric 100% Cotton One Wash Brushed fleece interior Rivet reinforced kangaroo pocket design Ribbed cuffs an",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/barns-matched-dec8-12-f9a4f950-27bf-4418-8ac7-f0261afffce1.png?v=1796719073",
+      "brandUrl": "https://www.okayamadenim.com/products/barns-outfitters-cozun-rivet-sweatshirt-gray",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15541085962536",
+      "name": "Barns Outfitters \"Cozun\" Rivet Crewneck Sweatshirt (Black)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Knitwear & Sweaters",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 235,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Tops",
+      "description": "BR-26461 BLK Original \"Cozun\" sinker weave fabric 100% Cotton One Wash Brushed fleece interior Rivet reinforced kangaroo pocket design Ribbed cuffs an",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/barns-matched-dec8-14-d474a23d-0692-4d55-be0f-03ae001c3158.png?v=1796719073",
+      "brandUrl": "https://www.okayamadenim.com/products/barns-outfitters-cozun-rivet-crewneck-sweatshirt-black",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15540921270568",
+      "name": "Barns Outfitters 90's Heavyweight Football Tee (Black)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 135,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Tops",
+      "description": "BR-26403 BL Original heavyweight 10-count yarn sweat fabric 100% Cotton One Wash 90's American football shirt motif \"Removed label\" stitching construc",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/barns-matched-dec8-2-621b1328-b035-4bdf-8415-ed60aeb57097.png?v=1796719065",
+      "brandUrl": "https://www.okayamadenim.com/products/barns-outfitters-90s-football-tee-black",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15541093826856",
+      "name": "Barns Outfitters \"Cozun\" Rivet Crewneck Sweatshirt (Navy)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Knitwear & Sweaters",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 235,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Tops",
+      "description": "BR-26461 NV Original \"Cozun\" sinker weave fabric 100% Cotton One Wash Brushed fleece interior Rivet reinforced kangaroo pocket design Ribbed cuffs and",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/barns-matched-dec8-16-d6554a83-53b5-4447-b5f1-ef23f1053bfb.png?v=1796719073",
+      "brandUrl": "https://www.okayamadenim.com/products/barns-outfitters-cozun-rivet-crewneck-sweatshirt-navy",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15543245406504",
+      "name": "Barns Outfitters \"Cozun\" Crewneck Sweatshirt",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Knitwear & Sweaters",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 228,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Tops",
+      "description": "BR-3301 GRY Original \"Cozun\" sinker weave fabric 100% Cotton One Wash Brushed fleece interior Ribbed cuffs and hem Flatseam construction Barns Outfitt",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/barns-matched-dec8-22-c2b4e960-8112-4e00-b9e9-edf38fee9c81.png?v=1796719073",
+      "brandUrl": "https://www.okayamadenim.com/products/barns-outfitters-cozun-crewneck-sweatshirt",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15541107589416",
+      "name": "Barns Outfitters \"Heavy Fries\" L/S Tee (Oatmeal)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 124,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Tops",
+      "description": "BR-8420 OA Original heavyweight 20-count yarn \"Heavy Fries\" fabric 95% Cotton, 5% Polyurethane One Wash Ribbed collar Somewhere between a traditional ",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/barns-matched-dec8-18-c15c3284-c793-469c-85df-9e8698c897b9.png?v=1796719073",
+      "brandUrl": "https://www.okayamadenim.com/products/barns-outfitters-heavy-fries-l-s-tee-oatmeal",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15541177942312",
+      "name": "Barns Outfitters \"Heavy Fries\" L/S Tee (Charcoal)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 124,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Tops",
+      "description": "BR-8420 OA Original heavyweight 20-count yarn \"Heavy Fries\" fabric 95% Cotton, 5% Polyurethane One Wash Ribbed collar Somewhere between a traditional ",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/barns-matched-dec8-20-5455e453-defc-4368-a450-3d33af025a0b.png?v=1796719073",
+      "brandUrl": "https://www.okayamadenim.com/products/barns-outfitters-heavy-fries-l-s-tee-charcoal",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15529661202728",
+      "name": "Loop & Weft 1960s Shoulder-Seam Raglan Crewneck Sweatshirt (V. Ivory)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Knitwear & Sweaters",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 290,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Tops",
+      "description": "LCS1011 (V. Ivory) 100% cotton Wakayama sinker-knit fleece with a brushed interior Two-piece shoulder-seam raglan sleeves Wide ribbed crewneck and ins",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/DSCF1461.jpg?v=1796355279",
+      "brandUrl": "https://www.okayamadenim.com/products/loop-weft-1960s-shoulder-seam-raglan-crewneck-sweatshirt-v-ivory",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15529661399336",
+      "name": "Loop & Weft 1960s Shoulder-Seam Raglan Crewneck Sweatshirt (Antique Black)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Knitwear & Sweaters",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 290,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Tops",
+      "description": "LCS1011 (Antique Black) 100% cotton Wakayama sinker-knit fleece with a brushed interior Two-piece shoulder-seam raglan sleeves Wide ribbed crewneck an",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/DSCF1470_92391222-15c7-4257-b3c1-cedac32f5004.jpg?v=1796355363",
+      "brandUrl": "https://www.okayamadenim.com/products/loop-weft-1960s-shoulder-seam-raglan-crewneck-sweatshirt-antique-black",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15529661563176",
+      "name": "Loop & Weft 1960s Shoulder-Seam Raglan Crewneck Sweatshirt (Army Olive)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Knitwear & Sweaters",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 290,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Tops",
+      "description": "LCS1011 (Army Olive) 100% cotton Wakayama sinker-knit fleece with a brushed interior Two-piece shoulder-seam raglan sleeves Wide ribbed crewneck and i",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/DSCF1453.jpg?v=1796355492",
+      "brandUrl": "https://www.okayamadenim.com/products/loop-weft-1960s-shoulder-seam-raglan-crewneck-sweatshirt-army-olive",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15529691676968",
+      "name": "Loop & Weft 1960s Shoulder-Seam Raglan Mock Neck Sweatshirt (Army Olive)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 273,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Tops",
+      "description": "LCS1013 (Army Olive) 100% cotton Wakayama sinker-knit fleece with a brushed interior Two-piece shoulder-seam raglan sleeves High mock neck in heavywei",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/DSCF1483.jpg?v=1796375557",
+      "brandUrl": "https://www.okayamadenim.com/products/loop-weft-1960s-shoulder-seam-raglan-mock-neck-sweatshirt-army-olive",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15529691709736",
+      "name": "Loop & Weft 1960s Shoulder-Seam Raglan Mock Neck Sweatshirt (V. Ivory)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 273,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Tops",
+      "description": "LCS1013 (V. Ivory) 100% cotton Wakayama sinker-knit fleece with a brushed interior Two-piece shoulder-seam raglan sleeves High mock neck in heavyweigh",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/DSCF1502.jpg?v=1796375433",
+      "brandUrl": "https://www.okayamadenim.com/products/loop-weft-1960s-shoulder-seam-raglan-mock-neck-sweatshirt-v-ivory",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15529691742504",
+      "name": "Loop & Weft 1960s Shoulder-Seam Raglan Mock Neck Sweatshirt (Antique Black)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 273,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Tops",
+      "description": "LCS1013 (Antique Black) 100% cotton Wakayama sinker-knit fleece with a brushed interior Two-piece shoulder-seam raglan sleeves High mock neck in heavy",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/DSCF1491_3b9fd4c3-048b-4bad-9f68-c7511bc4a340.jpg?v=1796374714",
+      "brandUrl": "https://www.okayamadenim.com/products/loop-weft-1960s-shoulder-seam-raglan-mock-neck-sweatshirt-antique-black",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-9686195929384",
+      "name": "Big John Loopwheel 2-Pack Crewneck Tee (White)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Knitwear & Sweaters",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 103,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "M2PCT (69) Each pack ships with two individual tees Original Big John Loopwheel fabric 100% Cotton Regular fit Binder neck construction Big John woven",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/Big-John-M2PCT-Pack-Tee-Loopwheel-7.jpg?v=1750233576",
+      "brandUrl": "https://www.okayamadenim.com/products/big-john-loopwheel-2-pack-crewneck-tee",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15490932867368",
+      "name": "Big John 12oz. \"GL3\" Vintage Jeans (Regular Straight)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 255,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Jeans",
+      "description": "M102SL-001 Big John original 12oz. \"GL3\" Selvedge denim 100% Cotton One Wash Regular Straight fit Red Line Selvedge ID Metal zipper fly opening Big Jo",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/DSCF0940_clipped_rev_1_ccc9dcd3-ff33-4b87-888d-532f34a58656.jpg?v=1794816811",
+      "brandUrl": "https://www.okayamadenim.com/products/big-john-12oz-gl3-vintage-jeans-regular-straight",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15490993750312",
+      "name": "Big John 16oz. \"Wild Duck\" Selvedge Jeans",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 269,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Jeans",
+      "description": "M1012RC Big John Original 16oz. \"Wild Duck\" Selvedge denim 100% Cotton (40% Recycled cotton yarns) One Wash Regular Straight fit Red Line Selvedge ID ",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/DSCF0973_clipped_rev_1.jpg?v=1794816448",
+      "brandUrl": "https://www.okayamadenim.com/products/big-john-16oz-wild-duck-selvedge-jeans",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15452223799592",
+      "name": "Big John Heavyweight Honeycomb Thermal Tee (Blue)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 159,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Tops",
+      "description": "MTE007 Original heavyweight honeycomb thermal fabric 100% cotton One Wash Drop-shoulder construction Vintage-inspired ribbed cuffs and collar Drawing ",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/look_19_cd66fb65-3ba2-4217-a683-0db44d4f40f8.jpg?v=1793258489",
+      "brandUrl": "https://www.okayamadenim.com/products/big-john-heavyweight-thermal-tee-blue",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-10197493317928",
+      "name": "Studio D'Artisan Duck Work Pants (Black)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 269,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Jeans",
+      "description": "1934 BK Original sanforized Japanese Duck Fabric 100% Cotton One Wash Garment dyed SDA original hardware Wide Straight silhouette Metal zipper fly ope",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/DSCF8848_clipped_rev_1.jpg?v=1792118833",
+      "brandUrl": "https://www.okayamadenim.com/products/pre-order-studio-dartisan-duck-work-pants-black",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15427141304616",
+      "name": "Studio D'Artisan 8213 Loopwheel Henley (Charcoal Black)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 179,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "8213 Original SDA Loopwheel Fabric 100% Cotton Slim fit silhouette Henley neck opening Ribbed collar Crafted in Wakayama with one of the only “Tsuri-A",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/DSCF8855_clipped_rev_1.jpg?v=1792116529",
+      "brandUrl": "https://www.okayamadenim.com/products/studio-dartisan-8213-loopwheel-henley-charcoal-black",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-15412426703144",
+      "name": "OD+TR Heavyweight \"Aizome\" Ringer Tee",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 241,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "ODTR001 Japanese open-end yarn fabric body 100% Cotton One Wash Loopwheel (tubular) construction Natural Indigo yarn-dyed ribbing and chest pocket Rec",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/DSCF7869_clipped_rev_1.jpg?v=1791285297",
+      "brandUrl": "https://www.okayamadenim.com/products/od-tr-heavyweight-aizome-ringer-tee",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-10197475426600",
+      "name": "Studio D'Artisan Indigo \"Ring Wabash\" Pants (Wide Straight)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 269,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Bottoms",
+      "description": "1932 Japanese 10oz. Indigo Ring Wabash fabric 100% Cotton Regular Straight fit One Wash 4 Button fly featuring Original Studio D'Artisan metal buttons",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/DSCF8829_clipped_rev_1.jpg?v=1792116926",
+      "brandUrl": "https://www.okayamadenim.com/products/pre-order-studio-dartisan-indigo-ring-wabash-pants-wide-straight",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-10447585607976",
+      "name": "Big John Heavyweight Rope Dyed Indigo Check Flannel Work Shirt (Blue)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Shirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 290,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Shirt",
+      "description": "MS001G BLC Big John Original Heavyweight Indigo/Blue Check Flannel fabric 100% Cotton One Wash Rope-dyed Indigo yarns Slim fit silhouette Double chest",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/DSCF7324_clipped_rev_1_0fb5b536-60f3-4cf5-a509-c6f9a0f007ff.jpg?v=1789717900",
+      "brandUrl": "https://www.okayamadenim.com/products/big-john-heavyweight-check-flannel-work-shirt-blue",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-4181011398744",
+      "name": "TCB 50's Regular Straight Selvedge Jeans",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 255,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Jeans",
+      "description": "50's 13.5oz. Japanese Selvedge denim 100% Zimbabwe Cotton One Wash Regular Straight Fit (Based off the 1950's Levis 501) 5 metal button fly Pink Selve",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/1_ef3403f4-0ee3-43c1-90ac-1fcb9f97547e.jpg?v=1795596870",
+      "brandUrl": "https://www.okayamadenim.com/products/tcb-50s-regular-straight-selvedge-jeans",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-4182122233944",
+      "name": "TCB 20's Regular Straight Selvedge Jeans",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 273,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Jeans",
+      "description": "20's 12.5 oz. Japanese Selvedge denim 100% Memphis Cotton One Wash Regular Straight Fit 5 metal button fly Suspender button waistline Metal cinch back",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/products/TCB-20_s-Jeans-14.JPG?v=1579991589",
+      "brandUrl": "https://www.okayamadenim.com/products/tcb-20s-regular-straight-selvedge-jeans",
+      "isLive": true
+    },
+    {
+      "id": "live-okayamadenim-10407934886184",
+      "name": "Japan Blue 12oz. Selvedge Jeans (Slim Straight)",
+      "brand": "Okayama Denim",
+      "origin": "Okayama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Downtown Boy"
+      ],
+      "priceCad": 269,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Jeans",
+      "description": "JMJE1200 Original 12oz. Sanforized Selvedge Denim 100% cotton One wash Slim Straight silhouette UNIVERSAL Japan® metal zipper fly opening Blue Selvedg",
+      "image": "https://cdn.shopify.com/s/files/1/0093/5442/files/1_f0a85c83-ec74-4c9d-9a06-171741db7423.jpg?v=1787299910",
+      "brandUrl": "https://www.okayamadenim.com/products/japan-blue-12oz-selvedge-jeans-slim-straight",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-15492073455690",
+      "name": "F0550 11oz DENIM WORK TROUSERS",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 240,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Jeans",
+      "description": "Made from original 11oz nep denim, these trousers combine the relaxed character of French workwear with the rugged construction of traditional U.S. wo",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/F0550-1.jpg?v=1794997765",
+      "brandUrl": "https://www.denimio.com/products/f0550-11oz-denim-work-trousers",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-15545708937290",
+      "name": "XX-019-WID 14oz Double Indigo Denim Relax Tapered 【Warehouse Find】",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 247,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Jeans",
+      "description": "XX-019-WID 14oz Double Indigo Denim Relax Tapered",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/IMG_5964.jpg?v=1796727707",
+      "brandUrl": "https://www.denimio.com/products/xx-019-wid-14oz-double-indigo-denim-relax-tapered-warehouse-find",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-15430443925578",
+      "name": "MS001G INDIGO CHECK FLANNEL SHIRT (2COLORS)",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Shirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 269,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Shirts",
+      "description": "MS001G INDIGO CHECK FLANNEL SHIRT (2COLORS)",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/MS001GBLC-1.jpg?v=1792744990",
+      "brandUrl": "https://www.denimio.com/products/ms001g",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207590883402",
+      "name": "771-22 Lot.771 15oz Selvedge Denim Standard Jeans",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 215,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Jeans",
+      "description": "771-22 Lot.771 15oz Selvedge Denim Standard Jeans",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/burgus771_001.jpg?v=1779336533",
+      "brandUrl": "https://www.denimio.com/products/77122",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-15430435307594",
+      "name": "F0548 9oz HICKORY WORK PANTS",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 240,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Pants",
+      "description": "F0548 9oz HICKORY WORK PANTS",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/F0548HKRNVY-1.jpg?v=1792744639",
+      "brandUrl": "https://www.denimio.com/products/f0548",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207610282058",
+      "name": "F0542 MOUNTAIN HIKE TROUSERS",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 201,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Pants",
+      "description": "F0542 MOUNTAIN HIKE TROUSERS -Material : 100% COTTON BACK SATTIN",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/0K7A6215-2-scaled.jpg?v=1795412620",
+      "brandUrl": "https://www.denimio.com/products/f0542",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207627255882",
+      "name": "LSOS Lightweight Shinkai Oversized Shirt",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 83,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "*This item is final sale and is not eligible for returns or exchanges.*",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/LS1711OS-1.jpg?v=1795172385",
+      "brandUrl": "https://www.denimio.com/products/ls1711os",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207623061578",
+      "name": "J3937J01 Jacket",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Outerwear & Overshirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 166,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Jackets & Coveralls",
+      "description": "*This item is final sale and is not eligible for returns or exchanges.* Material: 40% cotton, 40% wool, 20% polyester Made in Japan",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/J3937J01-6.jpg?v=1795161498",
+      "brandUrl": "https://www.denimio.com/products/j3937j01",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207618113610",
+      "name": "GZ-MS5P-0402 Monster Stretch 5 pockets pants ID",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 148,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Jeans",
+      "description": "GZ-MS5P-0402 Monster Stretch 5 pockets pants ID",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/GZMS5P0402-0.jpg?v=1779337458",
+      "brandUrl": "https://www.denimio.com/products/gzms5p0402id",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207646195786",
+      "name": "ONI-665S-DGY 15oz Stretch Deep Gray Overdye Relax Spike",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 248,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Jeans",
+      "description": "*This item is final sale and is not eligible for returns or exchanges.* - RELAX SPIKE - Cotton 98%, Polyurethane 2% - DEEP GRAY OVERDYE",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/20201218_201218_22.jpg?v=1779338430",
+      "brandUrl": "https://www.denimio.com/products/oni665sdgy",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207620964426",
+      "name": "BURGUS PLUS L/S Henley Neck Tee HBP010",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 77,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "BURGUS PLUS L/S Henley Neck Tee HBP010",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/hbp-010-7.jpg?v=1779337543",
+      "brandUrl": "https://www.denimio.com/products/hbp010",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-15430429671498",
+      "name": "BR-26382 VINTAGE LIKE SW SLD (4COLORS)",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 173,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "BR-26382 VINTAGE LIKE SW SLD (4COLORS)",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/BR26382-1.jpg?v=1792744465",
+      "brandUrl": "https://www.denimio.com/products/br26382",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207596847178",
+      "name": "BR-23190 DOUBLE SIDE PANTS",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 193,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Pants",
+      "description": "BR-23190 DOUBLE SIDE PANTS",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/BR23190BLK-0.jpg?v=1795082578",
+      "brandUrl": "https://www.denimio.com/products/br23190",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207597961290",
+      "name": "BR-25322 TUBE LS PT TEES PG",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 86,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "BR-25322 TUBE LS PT TEES PG",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/BR25322-0.jpg?v=1795080234",
+      "brandUrl": "https://www.denimio.com/products/br25322",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207598256202",
+      "name": "BR-25343 JP MADE LS TEE PT",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 81,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "BR-25343 JP MADE LS TEE PT",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/BR25343-0.jpg?v=1795079766",
+      "brandUrl": "https://www.denimio.com/products/br25343",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-15493478711370",
+      "name": "S102RZ 14oz Selvedge Straight Denim Zip Fly",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 184,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Jeans",
+      "description": "Made from 14oz selvedge denim, these jeans offer a classic straight fit with a balanced weight that works comfortably across seasons. The fabric is su",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/S102RZ-1.jpg?v=1795068136",
+      "brandUrl": "https://www.denimio.com/products/s102rz-14oz-selvedge-straight-denim-zip-fly",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207600058442",
+      "name": "BR-8146SP COZUN HENRY T-SHIRT",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 119,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "BR-8146SP COZUN HENRY T-SHIRT",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/BR8146SPBLK-1.jpg?v=1795068069",
+      "brandUrl": "https://www.denimio.com/products/br8146sp",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207612805194",
+      "name": "F3509 BAND COLLAR SHIRT SUPIMA COTTON STRIPE",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 228,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "F3509 BAND COLLAR SHIRT SUPIMA COTTON STRIPE",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/F3509BL-1.jpg?v=1795066805",
+      "brandUrl": "https://www.denimio.com/products/f3509",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207612739658",
+      "name": "F3507 INDIGO GAUZE WORK SHIRT",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 253,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "F3507 INDIGO GAUZE WORK SHIRT",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/F3507NVY-1.jpg?v=1795066268",
+      "brandUrl": "https://www.denimio.com/products/f3507",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207598026826",
+      "name": "BR-25325 SHAGGY STRIPE SHIRTS",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 192,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "BR-25325 SHAGGY STRIPE SHIRTS",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/BR25325-1.jpg?v=1779336786",
+      "brandUrl": "https://www.denimio.com/products/br25325",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207610511434",
+      "name": "F1134 Pique 5P Pants 28(NAVY)",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 201,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Pants",
+      "description": "F1134 Pique 5P Pants 28(NAVY)",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/F1134NVY_1.jpg?v=1779337215",
+      "brandUrl": "https://www.denimio.com/products/f1134nvy",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207597535306",
+      "name": "BR-25226 100/2 BROAD BAND SHIRT (WHITE,BLACK,BLUE GRAY)",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Shirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 121,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Shirts",
+      "description": "BR-25226 100/2 BROAD BAND SHIRT (WHITE,BLACK,BLUE GRAY) *This item is final sale and is not eligible for returns or exchanges.*",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/BR25226.jpg?v=1794992822",
+      "brandUrl": "https://www.denimio.com/products/br25226",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207600091210",
+      "name": "BR-8302 COZUN BIG CONCHO HALF-SLEEVE TEE",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 77,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "BR-8302 COZUN BIG CONCHO HALF-SLEEVE TEE *This item is final sale and is not eligible for returns or exchanges.*",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/BR8302-2.jpg?v=1779336858",
+      "brandUrl": "https://www.denimio.com/products/br8302",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207618670666",
+      "name": "GZ-OPCKN-0305 Graphzero Open Color S / S Shirt Kendo",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Shirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 150,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Workwear",
+      "description": "From graphzero comes a simple and easy to wear open collar shirt that combines vintage dress and work details. The denim base is woven with the weave ",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/160801497.jpg?v=1779337473",
+      "brandUrl": "https://www.denimio.com/products/gzopckn0305",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207582068810",
+      "name": "DP10002 15219147 14.0oz 2ND TYPE",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Outerwear & Overshirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 241,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Jackets & Coveralls",
+      "description": "*This item is final sale and is not eligible for returns or exchanges.* FEATURE Inspired by 2nd TYPE, silhouette is bit tight. Used G9 which is power ",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/15219147_1.jpg?v=1779336223",
+      "brandUrl": "https://www.denimio.com/products/15219147",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207653306442",
+      "name": "SC42021 14.25oz DENIM “2021 MODEL”  SLIM TAPERED",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 247,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Workwear",
+      "description": "SC42021 14.25oz DENIM “2021 MODEL” SLIM TAPERED",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/070917_000000000345.jpg?v=1779338711",
+      "brandUrl": "https://www.denimio.com/products/sc42021",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207653240906",
+      "name": "SC42009 12oz Standard Denim 1947 Model Type-II",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 247,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Jeans",
+      "description": "SC42009 12oz Standard Denim 1947 Model Type-II",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/sc42009_1.jpg?v=1779338709",
+      "brandUrl": "https://www.denimio.com/products/sc42009",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8287145099338",
+      "name": "KOJIMA GENES rnb102s 15oz Selvedge Slim denim",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 161,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Jeans",
+      "description": "KOJIMA GENES rnb102s 15oz Selvedge Slim denim",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/RNB102S_1.jpg?v=1785471019",
+      "brandUrl": "https://www.denimio.com/products/rnb102s",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207593537610",
+      "name": "9913 Loopwheeled Pack T-shirt",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 119,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "The \"Tsuri-Ami machine,\" unique to Wakayama Prefecture in the world, weaves fabric in a cylindrical shape. Despite its low production efficiency of ab",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/9913_basic.jpg?v=1779336630",
+      "brandUrl": "https://www.denimio.com/products/9913",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207620997194",
+      "name": "HBP-016 Henley L / S T-Shirt (Off-white, red, navy)",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 77,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "FEATURE Henry neck T of BURGUS PLUS. Uneven, plump cotton Jeasey. Item wearing and comfortable to wear. The color is off-white and olive. Flat Cima al",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/HBP016_4.jpg?v=1779337544",
+      "brandUrl": "https://www.denimio.com/products/hbp016",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207599894602",
+      "name": "BR-7100 vintage skipper polo (5 Colors)",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 102,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "BR-7100 vintage skipper polo (5 Colors)",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/br7100gry_1.jpg?v=1779336851",
+      "brandUrl": "https://www.denimio.com/products/br7100",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207595405386",
+      "name": "FRUIT OF THE LOOM BBCJP171ST001 ARCH LOGO CREWNECK TEE - 3COLORS PACK 17SPRING (JP EXCLUSIVE)",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Knitwear & Sweaters",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 73,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "FRUIT OF THE LOOM BBCJP171ST001 ARCH LOGO CREWNECK TEE - 3COLORS PACK 17SPRING (JP EXCLUSIVE)",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/bbcjp171st001_1.jpg?v=1779336687",
+      "brandUrl": "https://www.denimio.com/products/bbcjp171st001",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207608676426",
+      "name": "Lot 267 Front V Crew neck T",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Knitwear & Sweaters",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 76,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "Lot 267 Front V Crew neck T",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/img_825802-preview.png?v=1779337154",
+      "brandUrl": "https://www.denimio.com/products/dne267",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207653470282",
+      "name": "SC42966 14oz Denim 1966 Model",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 258,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Jeans",
+      "description": "SC42966 14oz Denim 1966 Model",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/sc42966_1.jpg?v=1779338724",
+      "brandUrl": "https://www.denimio.com/products/sc42966",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207653437514",
+      "name": "SC42955 14oz. DENIM 1955Z MODEL (ZIPPER FLY)",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 258,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Jeans",
+      "description": "SC42955 14oz. DENIM 1955Z MODEL (ZIPPER FLY)",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/SC42955-1.jpg?v=1779338723",
+      "brandUrl": "https://www.denimio.com/products/sc42955",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-15430451462218",
+      "name": "Lot No. SC39739 / MADRAS CHECK PATCHWORK OPEN SHIRT",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Shirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 160,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Shirts",
+      "description": "Lot No. SC39739 / MADRAS CHECK PATCHWORK OPEN SHIRT",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/SC39739RED-F.jpg?v=1792745233",
+      "brandUrl": "https://www.denimio.com/products/sc39739",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207658090570",
+      "name": "【Restock】SJSLT-SC01 \"Samurai Cotton Project\" Long Sleeve Shirt",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Shirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 221,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Workwear",
+      "description": "SJSLT-SC01 \"Samurai Cotton Project\" Long Sleeve Shirt-DARK KURI-XXXL",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/SJSLT-SC01-NAT-_1_1024x_f416bc39-3460-4d35-a027-259df3359381.jpg?v=1779338874",
+      "brandUrl": "https://www.denimio.com/products/sjsltsc01",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-8207654158410",
+      "name": "SD-103 15oz TIGHT STRAIGHT",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 299,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Jeans",
+      "description": "The most popular item in D'Artisan's standard jeans. The dark dyeing, the roughness characteristic of the raw fabric (kibata), and the firmness of the",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/SD-103.jpg?v=1779338744",
+      "brandUrl": "https://www.denimio.com/products/sd103",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-15430422036554",
+      "name": "1874 Chino Trousers",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 204,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Pants",
+      "description": "Note : This item is unwashed (non-washed) and will shrink after washing. Approximate shrinkage after washing: Waist : -1 cm Inseam : -1.5 cm",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/1874_BE_F.jpg?v=1792744251",
+      "brandUrl": "https://www.denimio.com/products/1874",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-15434171351114",
+      "name": "【vleed prologue】VL-002 Multi High Function Jersey /Raglan L/S Tee",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 141,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "【vleed prologue】VL-002 Multi High Function Jersey /Raglan L/S Tee",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/VL002BKWH-1.jpg?v=1792988113",
+      "brandUrl": "https://www.denimio.com/products/vl002",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-15430457229386",
+      "name": "【vleed prologue】VL-001 Multi High Function Jersey / S/S Tee",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 119,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "【vleed prologue】VL-001 Multi High Function Jersey / S/S Tee",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/VL001BKWH-0.jpg?v=1792745429",
+      "brandUrl": "https://www.denimio.com/products/vl001",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-15430457163850",
+      "name": "TROPHY CLOTHING - HARVEST L/S SHIRT (STRIPE) TR-SH04",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Outerwear & Overshirts",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 226,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "Shirts",
+      "description": "TROPHY CLOTHING - HARVEST L/S SHIRT (STRIPE) TR-SH04",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/TRSH04SP-1.jpg?v=1792745426",
+      "brandUrl": "https://www.denimio.com/products/trsh04sp",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-15430456442954",
+      "name": "TR26SS-210 Atelier Logo Open End S/S Tee (4COLORS)",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 119,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "TR26SS-210 Atelier Logo Open End S/S Tee (4COLORS)",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/TR26SS210WHT-1.jpg?v=1792745396",
+      "brandUrl": "https://www.denimio.com/products/tr26ss210",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-15430456311882",
+      "name": "TCB New Cats Drive Jeans",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Trousers & Denim",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 275,
+      "sizes": [
+        "30×32"
+      ],
+      "defaultSize": "30×32",
+      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
+      "fabric": "Jeans",
+      "description": "TCBCATSDRIVEJEANS",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/TCBCATSDRIVEJEANS-1.jpg?v=1792745387",
+      "brandUrl": "https://www.denimio.com/products/tcbcatsdrivejeans",
+      "isLive": true
+    },
+    {
+      "id": "live-denimiojapan-15430454673482",
+      "name": "SJST26-106 Aged Cotton Inlay Loopwheel Tee \"Pull Against The Current\"",
+      "brand": "Denimio Japan",
+      "origin": "Yokohama, Japan",
+      "isCanadian": false,
+      "category": "Tees & Henleys",
+      "styles": [
+        "Workwear",
+        "Vintage",
+        "Minimalist"
+      ],
+      "priceCad": 148,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "defaultSize": "M",
+      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
+      "fabric": "T-Shirts",
+      "description": "SJST26-106 Aged Cotton Inlay Loopwheel Tee \"Pull Against The Current\"",
+      "image": "https://cdn.shopify.com/s/files/1/0694/0413/1402/files/SJST26106BLK-1.jpg?v=1792745336",
+      "brandUrl": "https://www.denimio.com/products/sjst26106",
       "isLive": true
     }
   ]

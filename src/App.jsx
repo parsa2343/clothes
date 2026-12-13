@@ -3,6 +3,7 @@ import {
   Bookmark,
   Download,
   ExternalLink,
+  EyeOff,
   Grid,
   Heart,
   Layers,
@@ -29,6 +30,14 @@ export default function App() {
   const [catalogLimit, setCatalogLimit] = useState(24);
   const [shuffleTick, setShuffleTick] = useState(0);
 
+  const [mutedBrands, setMutedBrands] = useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem('atelier_muted_brands') || '[]');
+    } catch {
+      return [];
+    }
+  });
+
   const [liveItems, setLiveItems] = useState([]);
   const [customItems, setCustomItems] = useState(() => {
     try {
@@ -54,6 +63,10 @@ export default function App() {
   const [toast, setToast] = useState(null);
   const [installPrompt, setInstallPrompt] = useState(null);
   const [isStandalone, setIsStandalone] = useState(false);
+
+  useEffect(() => {
+    localStorage.setItem('atelier_muted_brands', JSON.stringify(mutedBrands));
+  }, [mutedBrands]);
 
   useEffect(() => {
     localStorage.setItem('atelier_custom_items', JSON.stringify(customItems));
@@ -101,7 +114,24 @@ export default function App() {
     setTimeout(() => setToast(null), 2200);
   }, []);
 
-  const allCatalog = useMemo(() => {
+  const toggleMuteBrand = useCallback(
+    (brand) => {
+      setMutedBrands((prev) => {
+        const isMuted = prev.includes(brand);
+        if (isMuted) {
+          showToast(`Restored ${brand} to your deck`);
+          return prev.filter((b) => b !== brand);
+        } else {
+          if (brandFilter === brand) setBrandFilter('All');
+          showToast(`Hidden ${brand} from deck & future syncs`);
+          return [...prev, brand];
+        }
+      });
+    },
+    [brandFilter, showToast]
+  );
+
+  const rawCatalog = useMemo(() => {
     const merged = [...customItems, ...liveItems, ...CATALOG];
     const seenIds = new Set();
     return merged.filter((item) => {
@@ -111,11 +141,47 @@ export default function App() {
     });
   }, [customItems, liveItems]);
 
+  const brandStats = useMemo(() => {
+    const map = {};
+    for (const item of rawCatalog) {
+      if (!map[item.brand]) {
+        map[item.brand] = {
+          brand: item.brand,
+          origin: item.origin,
+          isCanadian: item.isCanadian,
+          count: 0,
+        };
+      }
+      map[item.brand].count += 1;
+    }
+    return Object.values(map).sort(
+      (a, b) => Number(b.isCanadian) - Number(a.isCanadian) || b.count - a.count
+    );
+  }, [rawCatalog]);
+
+  const allCatalog = useMemo(() => {
+    const mutedSet = new Set(mutedBrands);
+    return rawCatalog.filter((item) => !mutedSet.has(item.brand));
+  }, [rawCatalog, mutedBrands]);
+
   const brandsList = useMemo(() => {
     return ['All', ...Array.from(new Set(allCatalog.map((i) => i.brand)))];
   }, [allCatalog]);
 
-  // Filtered catalog (prioritizing live items and Canadian brands first)
+  // Compute style affinity from saved items to personalize recommendations
+  const styleAffinity = useMemo(() => {
+    const counts = {};
+    for (const item of rawCatalog) {
+      if (savedIds.includes(item.id)) {
+        for (const s of item.styles) {
+          counts[s] = (counts[s] || 0) + 1;
+        }
+      }
+    }
+    return counts;
+  }, [rawCatalog, savedIds]);
+
+  // Filtered catalog (prioritizing live items, Canadian brands, and user's saved style affinity)
   const filteredCatalog = useMemo(() => {
     const base = allCatalog.filter((item) => {
       if (category !== 'All' && item.category !== category) return false;
@@ -127,9 +193,12 @@ export default function App() {
     });
 
     if (shuffleTick === 0) {
+      const score = (item) =>
+        item.styles.reduce((sum, s) => sum + (styleAffinity[s] || 0), 0);
       return base.sort(
         (a, b) =>
           Number(Boolean(b.isLive)) - Number(Boolean(a.isLive)) ||
+          score(b) - score(a) ||
           Number(b.isCanadian) - Number(a.isCanadian)
       );
     }
@@ -139,7 +208,7 @@ export default function App() {
       [copy[i], copy[j]] = [copy[j], copy[i]];
     }
     return copy;
-  }, [allCatalog, category, styleFilter, brandFilter, maxPrice, canadianOnly, shuffleTick]);
+  }, [allCatalog, category, styleFilter, brandFilter, maxPrice, canadianOnly, shuffleTick, styleAffinity]);
 
   const swipeDeck = useMemo(() => {
     const seen = new Set([...savedIds, ...passedIds]);
@@ -589,6 +658,14 @@ export default function App() {
                   >
                     Open {activeCard.brand} Store <ExternalLink size={14} />
                   </a>
+                  <button
+                    type="button"
+                    className="btn-outline"
+                    style={{ color: 'var(--maple)', borderColor: 'rgba(158, 59, 43, 0.28)' }}
+                    onClick={() => toggleMuteBrand(activeCard.brand)}
+                  >
+                    <EyeOff size={14} /> Hide {activeCard.brand}
+                  </button>
                 </div>
               </aside>
             )}
@@ -741,8 +818,60 @@ export default function App() {
             <div className="grid-header">
               <h2 className="grid-title">Curated Catalog ({filteredCatalog.length})</h2>
               <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.76rem', color: 'var(--ink-muted)' }}>
-                15+ Niche &amp; Canadian Brands · All ≤ $300 CAD
+                {brandStats.length - mutedBrands.length} Active Brands · {mutedBrands.length} Hidden · All ≤ $300 CAD
               </span>
+            </div>
+
+            <div
+              style={{
+                background: 'var(--bg-elevated)',
+                border: '1px solid var(--border)',
+                borderRadius: 'var(--radius-md)',
+                padding: '14px 16px',
+                display: 'flex',
+                flexDirection: 'column',
+                gap: '10px',
+              }}
+            >
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
+                <span className="spec-key">
+                  Brands &amp; Preferences — Tap any brand to hide/show in your deck &amp; future syncs
+                </span>
+                {mutedBrands.length > 0 && (
+                  <button
+                    type="button"
+                    className="chip"
+                    onClick={() => {
+                      setMutedBrands([]);
+                      showToast('Restored all hidden brands');
+                    }}
+                  >
+                    Restore All ({mutedBrands.length})
+                  </button>
+                )}
+              </div>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
+                {brandStats.map((b) => {
+                  const isMuted = mutedBrands.includes(b.brand);
+                  return (
+                    <button
+                      key={b.brand}
+                      type="button"
+                      className={`chip ${!isMuted ? 'active' : ''}`}
+                      style={
+                        isMuted
+                          ? { opacity: 0.55, textDecoration: 'line-through' }
+                          : undefined
+                      }
+                      onClick={() => toggleMuteBrand(b.brand)}
+                      title={isMuted ? `Click to restore ${b.brand}` : `Click to hide ${b.brand}`}
+                    >
+                      {b.isCanadian ? '🍁 ' : b.origin.includes('Japan') ? '🇯🇵 ' : ''}
+                      {b.brand} ({b.count}) {isMuted ? '↺' : '✕'}
+                    </button>
+                  );
+                })}
+              </div>
             </div>
 
             <div className="wardrobe-grid">

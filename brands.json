@@ -118,5 +118,37 @@
     "isCanadian": false,
     "currency": "USD",
     "styles": ["Workwear", "Downtown Boy", "Vintage"]
+  },
+  {
+    "brand": "Hinoya Tokyo",
+    "domain": "hinoya.shop",
+    "origin": "Tokyo, Japan",
+    "isCanadian": false,
+    "currency": "JPY",
+    "styles": ["Workwear", "Vintage", "Eclectic Grandpa"]
+  },
+  {
+    "brand": "Kamakura Shirts",
+    "domain": "kamakurashirts.com",
+    "origin": "Tokyo, Japan",
+    "isCanadian": false,
+    "currency": "USD",
+    "styles": ["Smart Casual", "Dark Academia", "Minimalist"]
+  },
+  {
+    "brand": "Okayama Denim",
+    "domain": "www.okayamadenim.com",
+    "origin": "Okayama, Japan",
+    "isCanadian": false,
+    "currency": "USD",
+    "styles": ["Workwear", "Vintage", "Downtown Boy"]
+  },
+  {
+    "brand": "Denimio Japan",
+    "domain": "www.denimio.com",
+    "origin": "Yokohama, Japan",
+    "isCanadian": false,
+    "currency": "USD",
+    "styles": ["Workwear", "Vintage", "Minimalist"]
   }
 ]

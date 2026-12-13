@@ -6,6 +6,7 @@ const FX_TO_CAD = {
   USD: 1.38,
   GBP: 1.75,
   EUR: 1.5,
+  JPY: 0.0092,
 };
 
 const EXCLUDE_WORDS = [
