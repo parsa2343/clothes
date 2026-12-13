@@ -9,10 +9,11 @@ import {
   MapPin,
   RotateCcw,
   ShoppingBag,
+  Shuffle,
   Trash2,
   X,
 } from 'lucide-react';
-import { CATALOG, CATEGORIES, PRICE_CAPS, STYLES } from './data/catalog';
+import { BRANDS, CATALOG, CATEGORIES, PRICE_CAPS, STYLES } from './data/catalog';
 import SwipeCard from './components/SwipeCard';
 import BagDrawer from './components/BagDrawer';
 
@@ -20,8 +21,11 @@ export default function App() {
   const [view, setView] = useState('swipe'); // 'swipe' | 'saved' | 'catalog'
   const [category, setCategory] = useState('All');
   const [styleFilter, setStyleFilter] = useState('All');
+  const [brandFilter, setBrandFilter] = useState('All');
   const [maxPrice, setMaxPrice] = useState(300);
   const [canadianOnly, setCanadianOnly] = useState(false);
+  const [catalogLimit, setCatalogLimit] = useState(24);
+  const [shuffleTick, setShuffleTick] = useState(0);
 
   const [savedIds, setSavedIds] = useState(() => {
     try {
@@ -72,14 +76,25 @@ export default function App() {
 
   // Filtered catalog (prioritizing Canadian brands first)
   const filteredCatalog = useMemo(() => {
-    return CATALOG.filter((item) => {
+    const base = CATALOG.filter((item) => {
       if (category !== 'All' && item.category !== category) return false;
       if (styleFilter !== 'All' && !item.styles.includes(styleFilter)) return false;
+      if (brandFilter !== 'All' && item.brand !== brandFilter) return false;
       if (item.priceCad > maxPrice) return false;
       if (canadianOnly && !item.isCanadian) return false;
       return true;
-    }).sort((a, b) => Number(b.isCanadian) - Number(a.isCanadian));
-  }, [category, styleFilter, maxPrice, canadianOnly]);
+    });
+
+    if (shuffleTick === 0) {
+      return base.sort((a, b) => Number(b.isCanadian) - Number(a.isCanadian));
+    }
+    const copy = [...base];
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = (i * 31 + shuffleTick * 17) % (i + 1);
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  }, [category, styleFilter, brandFilter, maxPrice, canadianOnly, shuffleTick]);
 
   const swipeDeck = useMemo(() => {
     const seen = new Set([...savedIds, ...passedIds]);
@@ -201,7 +216,7 @@ export default function App() {
             <button
               type="button"
               id="nav-swipe"
-              className={`nav-tab ${view === 'swipe' ? 'active' : ''}`}
+              className={`nav-tab desktop-only-tab ${view === 'swipe' ? 'active' : ''}`}
               onClick={() => setView('swipe')}
             >
               <Layers size={15} />
@@ -210,7 +225,7 @@ export default function App() {
             <button
               type="button"
               id="nav-saved"
-              className={`nav-tab ${view === 'saved' ? 'active' : ''}`}
+              className={`nav-tab desktop-only-tab ${view === 'saved' ? 'active' : ''}`}
               onClick={() => setView('saved')}
             >
               <Bookmark size={15} />
@@ -220,7 +235,7 @@ export default function App() {
             <button
               type="button"
               id="nav-catalog"
-              className={`nav-tab ${view === 'catalog' ? 'active' : ''}`}
+              className={`nav-tab desktop-only-tab ${view === 'catalog' ? 'active' : ''}`}
               onClick={() => setView('catalog')}
             >
               <Grid size={15} />
@@ -234,7 +249,7 @@ export default function App() {
               onClick={() => setIsBagOpen(true)}
             >
               <ShoppingBag size={15} />
-              Brand Cart
+              Cart
               {savedItems.length > 0 && <span className="count-badge">{savedItems.length}</span>}
             </button>
             {!isStandalone && (
@@ -258,40 +273,65 @@ export default function App() {
         {/* Filter Bar */}
         <section className="filter-bar" aria-label="Catalog filters">
           <div className="filter-row">
-            <div className="filter-group">
-              <span className="filter-label">Type</span>
+            <div className="filter-types-scroll">
               {CATEGORIES.map((cat) => (
                 <button
                   key={cat}
                   type="button"
                   className={`chip ${category === cat ? 'active' : ''}`}
-                  onClick={() => setCategory(cat)}
+                  onClick={() => {
+                    setCategory(cat);
+                    setCatalogLimit(24);
+                  }}
                 >
                   {cat}
                 </button>
               ))}
             </div>
 
-            <div className="filter-group">
+            <div className="filter-selects-row">
               <button
                 type="button"
                 id="filter-canadian-btn"
                 className={`chip maple ${canadianOnly ? 'active' : ''}`}
-                onClick={() => setCanadianOnly((v) => !v)}
+                onClick={() => {
+                  setCanadianOnly((v) => !v);
+                  setCatalogLimit(24);
+                }}
               >
-                🍁 Canadian Only
+                🍁 Canadian
               </button>
+
+              <select
+                id="filter-brand-select"
+                className="select-control"
+                aria-label="Filter by brand"
+                value={brandFilter}
+                onChange={(e) => {
+                  setBrandFilter(e.target.value);
+                  setCatalogLimit(24);
+                }}
+              >
+                {BRANDS.map((b) => (
+                  <option key={b} value={b}>
+                    {b === 'All' ? 'All Brands' : b}
+                  </option>
+                ))}
+              </select>
 
               <select
                 id="filter-style-select"
                 className="select-control"
                 aria-label="Filter by style aesthetic"
                 value={styleFilter}
-                onChange={(e) => setStyleFilter(e.target.value)}
+                onChange={(e) => {
+                  setStyleFilter(e.target.value);
+                  setCatalogLimit(24);
+                }}
               >
                 {STYLES.map((s) => (
                   <option key={s} value={s}>
-                    {s === 'All' ? 'All Aesthetics' : s}
+                    {s === 'All' ? 'All Styles' : s}
                   </option>
                 ))}
               </select>
@@ -301,7 +341,10 @@ export default function App() {
                 className="select-control"
                 aria-label="Filter by max price"
                 value={maxPrice}
-                onChange={(e) => setMaxPrice(Number(e.target.value))}
+                onChange={(e) => {
+                  setMaxPrice(Number(e.target.value));
+                  setCatalogLimit(24);
+                }}
               >
                 {PRICE_CAPS.map((p) => (
                   <option key={p.value} value={p.value}>
@@ -321,7 +364,24 @@ export default function App() {
                 <span>
                   {swipeDeck.length} {swipeDeck.length === 1 ? 'piece' : 'pieces'} in deck
                 </span>
-                <span>No hoodies · No fast fashion · ≤$300 CAD</span>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setShuffleTick((t) => t + 1);
+                    showToast('Shuffled deck');
+                  }}
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: 4,
+                    fontFamily: 'var(--font-mono)',
+                    fontSize: '0.72rem',
+                    color: 'var(--ink)',
+                    fontWeight: 500,
+                  }}
+                >
+                  <Shuffle size={12} /> Shuffle
+                </button>
               </div>
 
               {activeCard ? (
@@ -628,7 +688,7 @@ export default function App() {
             </div>
 
             <div className="wardrobe-grid">
-              {filteredCatalog.map((item) => {
+              {filteredCatalog.slice(0, catalogLimit).map((item) => {
                 const isSaved = savedIds.includes(item.id);
                 return (
                   <article key={item.id} className="grid-card">
@@ -676,9 +736,60 @@ export default function App() {
                 );
               })}
             </div>
+
+            {filteredCatalog.length > catalogLimit && (
+              <div style={{ display: 'flex', justifyContent: 'center', marginTop: 8 }}>
+                <button
+                  type="button"
+                  className="btn-outline"
+                  style={{ width: 'auto', padding: '10px 24px' }}
+                  onClick={() => setCatalogLimit((n) => n + 24)}
+                >
+                  Show More ({filteredCatalog.length - catalogLimit} remaining)
+                </button>
+              </div>
+            )}
           </section>
         )}
       </main>
+
+      {/* Mobile Bottom Tab Bar */}
+      <nav className="mobile-bottom-nav" aria-label="Mobile navigation">
+        <button
+          type="button"
+          className={`mobile-nav-btn ${view === 'swipe' ? 'active' : ''}`}
+          onClick={() => setView('swipe')}
+        >
+          <Layers size={18} />
+          <span>Swipe</span>
+        </button>
+        <button
+          type="button"
+          className={`mobile-nav-btn ${view === 'saved' ? 'active' : ''}`}
+          onClick={() => setView('saved')}
+        >
+          <Bookmark size={18} />
+          <span>Saved</span>
+          {savedItems.length > 0 && <span className="mobile-nav-badge">{savedItems.length}</span>}
+        </button>
+        <button
+          type="button"
+          className={`mobile-nav-btn ${view === 'catalog' ? 'active' : ''}`}
+          onClick={() => setView('catalog')}
+        >
+          <Grid size={18} />
+          <span>Catalog</span>
+        </button>
+        <button
+          type="button"
+          className="mobile-nav-btn"
+          onClick={() => setIsBagOpen(true)}
+        >
+          <ShoppingBag size={18} />
+          <span>Cart</span>
+          {savedItems.length > 0 && <span className="mobile-nav-badge">{savedItems.length}</span>}
+        </button>
+      </nav>
 
       <BagDrawer
         isOpen={isBagOpen}
