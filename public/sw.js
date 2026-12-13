@@ -1,11 +1,12 @@
-const CACHE_NAME = 'atelier-nord-v1';
+const CACHE_NAME = 'atelier-nord-v2';
+const BASE_PATH = self.location.pathname.replace(/sw\.js$/, '');
 const APP_SHELL = [
-  '/',
-  '/index.html',
-  '/manifest.webmanifest',
-  '/icons/icon-192.png',
-  '/icons/icon-512.png',
-  '/icons/apple-touch-icon.png',
+  BASE_PATH,
+  `${BASE_PATH}index.html`,
+  `${BASE_PATH}manifest.webmanifest`,
+  `${BASE_PATH}icons/icon-192.png`,
+  `${BASE_PATH}icons/icon-512.png`,
+  `${BASE_PATH}icons/apple-touch-icon.png`,
 ];
 
 self.addEventListener('install', (event) => {
@@ -35,7 +36,6 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Navigation requests: network-first with offline fallback to cached index.html
   if (request.mode === 'navigate') {
     event.respondWith(
       fetch(request)
@@ -44,12 +44,11 @@ self.addEventListener('fetch', (event) => {
           caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
           return response;
         })
-        .catch(() => caches.match('/index.html'))
+        .catch(() => caches.match(`${BASE_PATH}index.html`))
     );
     return;
   }
 
-  // Static assets: cache-first, then network & cache
   event.respondWith(
     caches.match(request).then((cached) => {
       if (cached) return cached;
