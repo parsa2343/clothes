@@ -174,12 +174,22 @@ async function main() {
     results.push(...items);
   }
 
+  const seenKeys = new Set();
+  const seenImages = new Set();
+  const deduped = results.filter((item) => {
+    const key = `${item.brand.toLowerCase()}::${item.name.toLowerCase().replace(/\s+/g, ' ').trim()}`;
+    if (seenKeys.has(key) || seenImages.has(item.image)) return false;
+    seenKeys.add(key);
+    seenImages.add(item.image);
+    return true;
+  });
+
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
   fs.writeFileSync(
     outPath,
-    JSON.stringify({ updatedAt: new Date().toISOString(), count: results.length, items: results }, null, 2)
+    JSON.stringify({ updatedAt: new Date().toISOString(), count: deduped.length, items: deduped }, null, 2)
   );
-  console.log(`\nSaved ${results.length} live pieces to ${outPath}`);
+  console.log(`\nSaved ${deduped.length} unique live pieces (deduped from ${results.length}) to ${outPath}`);
 }
 
 main();

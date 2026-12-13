@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T17:02:36.242Z",
-  "count": 1145,
+  "updatedAt": "2026-12-13T17:41:05.581Z",
+  "count": 1131,
   "items": [
     {
       "id": "live-anin-7416405852246",
@@ -2638,30 +2638,6 @@
       "isLive": true
     },
     {
-      "id": "live-nakedfamousdenim-7567065612446",
-      "name": "True Guy - Left Hand Twill Selvedge - Sky Blue Edition",
-      "brand": "Naked & Famous Denim",
-      "origin": "Montreal, QC",
-      "isCanadian": true,
-      "category": "Trousers & Denim",
-      "styles": [
-        "Workwear",
-        "Downtown Boy",
-        "Vintage"
-      ],
-      "priceCad": 275,
-      "sizes": [
-        "30×32"
-      ],
-      "defaultSize": "30×32",
-      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
-      "fabric": "Jeans",
-      "description": "The Sky Blue Edition has the same stiff, crunchy feel as our classic Left Hand Twill Selvedge, in a pale blue inspired by the denim of the ’60s and ’7",
-      "image": "https://cdn.shopify.com/s/files/1/0322/0537/files/101119321.jpg?v=1706712951",
-      "brandUrl": "https://nakedandfamousdenim.com/products/true-guy-left-hand-twill-selvedge-sky-blue-edition",
-      "isLive": true
-    },
-    {
       "id": "live-nakedfamousdenim-15236614324589",
       "name": "Kimono Shirt - Double Sided Leopard Tiger Camo",
       "brand": "Naked & Famous Denim",
@@ -4611,30 +4587,6 @@
       "isLive": true
     },
     {
-      "id": "live-muttonhead-15780086448292",
-      "name": "Easy Guy - Loosey Goosey",
-      "brand": "Muttonhead",
-      "origin": "Toronto, ON",
-      "isCanadian": true,
-      "category": "Trousers & Denim",
-      "styles": [
-        "Workwear",
-        "Minimalist",
-        "Vintage"
-      ],
-      "priceCad": 215,
-      "sizes": [
-        "30×32"
-      ],
-      "defaultSize": "30×32",
-      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
-      "fabric": "Jeans",
-      "description": "The Loosey Goosey Selvedge is an 11.5oz Japanese selvedge denim woven with a deliberately loose construction. By reducing yarn density and tension dur",
-      "image": "https://cdn.shopify.com/s/files/1/0153/0959/files/101147303_jpg.webp?v=1793893916",
-      "brandUrl": "https://www.muttonheadstore.com/products/easy-guy-loosey-goosey",
-      "isLive": true
-    },
-    {
       "id": "live-muttonhead-15779769909412",
       "name": "Classic Crew - Rust Rainbow Speckle",
       "brand": "Muttonhead",
@@ -4671,7 +4623,7 @@
         "Minimalist",
         "Vintage"
       ],
-      "priceCad": 218,
+      "priceCad": 217,
       "sizes": [
         "30×32"
       ],
@@ -4695,7 +4647,7 @@
         "Minimalist",
         "Vintage"
       ],
-      "priceCad": 218,
+      "priceCad": 217,
       "sizes": [
         "30×32"
       ],
@@ -4719,7 +4671,7 @@
         "Minimalist",
         "Vintage"
       ],
-      "priceCad": 218,
+      "priceCad": 217,
       "sizes": [
         "30×32"
       ],
@@ -4743,7 +4695,7 @@
         "Minimalist",
         "Vintage"
       ],
-      "priceCad": 218,
+      "priceCad": 217,
       "sizes": [
         "30×32"
       ],
@@ -8186,30 +8138,6 @@
       "description": "Same pant, new name. Formerly NuStretch Relaxed Taper Trouser, this is the pant you know, just under a new name. Fit, fabric, and construction haven't",
       "image": "https://cdn.shopify.com/s/files/1/1662/1831/files/MPHR1924-DTK-NuStretch_Relaxed_Taper_Trouser-Evergreen_10383.jpg?v=1753910258",
       "brandUrl": "https://duer.ca/products/nustretch-athletic-taper-trouser-evergreen",
-      "isLive": true
-    },
-    {
-      "id": "live-duer-7657363144838",
-      "name": "NuStretch Athletic Taper Trouser - Desert Khaki",
-      "brand": "DUER",
-      "origin": "Vancouver, BC",
-      "isCanadian": true,
-      "category": "Trousers & Denim",
-      "styles": [
-        "Smart Casual",
-        "Workwear",
-        "Minimalist"
-      ],
-      "priceCad": 154,
-      "sizes": [
-        "30×32"
-      ],
-      "defaultSize": "30×32",
-      "fitNote": "30×32 Straight/Wide fit check. Verify inseam & rise on brand size chart.",
-      "fabric": "Pants",
-      "description": "Same pant, new name. Formerly NuStretch Relaxed Taper Trouser, this is the pant you know, just under a new name. Fit, fabric, and construction haven't",
-      "image": "https://cdn.shopify.com/s/files/1/1662/1831/files/1-MPHR1927-DTK_NuStretch_Relaxed_Taper_Trouser-Desert_Khaki_6855.jpg?v=1779317493",
-      "brandUrl": "https://duer.ca/products/nustretch-athletic-taper-trouser-desert-khaki-new",
       "isLive": true
     },
     {
@@ -19846,56 +19774,6 @@
       "isLive": true
     },
     {
-      "id": "live-alexmill-8043304255547",
-      "name": "Irving Puffer Vest",
-      "brand": "Alex Mill",
-      "origin": "New York, NY",
-      "isCanadian": false,
-      "category": "Outerwear & Overshirts",
-      "styles": [
-        "Smart Casual",
-        "Workwear",
-        "Minimalist"
-      ],
-      "priceCad": 186,
-      "sizes": [
-        "M",
-        "L"
-      ],
-      "defaultSize": "M",
-      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
-      "fabric": "Men's Jackets",
-      "description": "Our take on a great ’90s puffer vest, made in durable ripstop nylon. Details that make a difference: Durable ripstop nylon Warm poly fill Contrast lin",
-      "image": "https://cdn.shopify.com/s/files/1/0295/5521/files/MV014-3893-JADEITE-84447.jpg?v=1792435863",
-      "brandUrl": "https://www.alexmill.com/products/irving-puffer-vest-in-jadeite",
-      "isLive": true
-    },
-    {
-      "id": "live-alexmill-8043304124475",
-      "name": "Irving Puffer Vest",
-      "brand": "Alex Mill",
-      "origin": "New York, NY",
-      "isCanadian": false,
-      "category": "Outerwear & Overshirts",
-      "styles": [
-        "Smart Casual",
-        "Workwear",
-        "Minimalist"
-      ],
-      "priceCad": 186,
-      "sizes": [
-        "M",
-        "L"
-      ],
-      "defaultSize": "M",
-      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
-      "fabric": "Men's Jackets",
-      "description": "Our take on a great ’90s puffer vest, made in durable ripstop nylon. Details that make a difference: Durable ripstop nylon Warm poly fill Contrast lin",
-      "image": "https://cdn.shopify.com/s/files/1/0295/5521/files/MV014-3893-BRIGHT-EMBER-84224.jpg?v=1792435692",
-      "brandUrl": "https://www.alexmill.com/products/irving-puffer-vest-in-bright-ember",
-      "isLive": true
-    },
-    {
       "id": "live-alexmill-7935473123387",
       "name": "Marled Rollneck In Merino Wool",
       "brand": "Alex Mill",
@@ -19921,56 +19799,6 @@
       "isLive": true
     },
     {
-      "id": "live-alexmill-7469694779451",
-      "name": "Marled Rollneck In Merino Wool",
-      "brand": "Alex Mill",
-      "origin": "New York, NY",
-      "isCanadian": false,
-      "category": "Knitwear & Sweaters",
-      "styles": [
-        "Smart Casual",
-        "Workwear",
-        "Minimalist"
-      ],
-      "priceCad": 190,
-      "sizes": [
-        "M",
-        "L"
-      ],
-      "defaultSize": "M",
-      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
-      "fabric": "Men's Sweaters",
-      "description": "THE perfect rollneck. Shop and see why. Details that make a difference: Side slits Boxy fit 100% extrafine merino wool Slightly dropped shoulders Sign",
-      "image": "https://cdn.shopify.com/s/files/1/0295/5521/files/MW293-2488-MARLED-BLUE-45417.jpg?v=1760714550",
-      "brandUrl": "https://www.alexmill.com/products/marled-rollneck-in-merino-wool-in-marled-blue",
-      "isLive": true
-    },
-    {
-      "id": "live-alexmill-7469694648379",
-      "name": "Marled Rollneck In Merino Wool",
-      "brand": "Alex Mill",
-      "origin": "New York, NY",
-      "isCanadian": false,
-      "category": "Knitwear & Sweaters",
-      "styles": [
-        "Smart Casual",
-        "Workwear",
-        "Minimalist"
-      ],
-      "priceCad": 190,
-      "sizes": [
-        "M",
-        "L"
-      ],
-      "defaultSize": "M",
-      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
-      "fabric": "Men's Sweaters",
-      "description": "THE perfect rollneck. Shop and see why. Details that make a difference: Side slits Boxy fit 100% extrafine merino wool Slightly dropped shoulders Sign",
-      "image": "https://cdn.shopify.com/s/files/1/0295/5521/files/MW293-2488-MARLED-CEDAR-45332.jpg?v=1760714622",
-      "brandUrl": "https://www.alexmill.com/products/marled-rollneck-in-merino-wool-in-marled-cedar",
-      "isLive": true
-    },
-    {
       "id": "live-alexmill-7935402934331",
       "name": "Phillip Donegal Sweater in Merino Wool",
       "brand": "Alex Mill",
@@ -19993,81 +19821,6 @@
       "description": "Donegal sweaters were first made back in the 19th century in County Donegal, Ireland. Some things never go out of style. Details that make a differenc",
       "image": "https://cdn.shopify.com/s/files/1/0295/5521/files/MW338-2032-SUNFLOWER-83577.jpg?v=1790973180",
       "brandUrl": "https://www.alexmill.com/products/phillip-donegal-sweater-in-merino-wool-in-sunflower",
-      "isLive": true
-    },
-    {
-      "id": "live-alexmill-7935402770491",
-      "name": "Phillip Donegal Sweater in Merino Wool",
-      "brand": "Alex Mill",
-      "origin": "New York, NY",
-      "isCanadian": false,
-      "category": "Knitwear & Sweaters",
-      "styles": [
-        "Smart Casual",
-        "Workwear",
-        "Minimalist"
-      ],
-      "priceCad": 163,
-      "sizes": [
-        "M",
-        "L"
-      ],
-      "defaultSize": "M",
-      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
-      "fabric": "Men's Sweaters",
-      "description": "Donegal sweaters were first made back in the 19th century in County Donegal, Ireland. Some things never go out of style. Details that make a differenc",
-      "image": "https://cdn.shopify.com/s/files/1/0295/5521/files/MW338-2032-OATMEAL-84270.jpg?v=1790973246",
-      "brandUrl": "https://www.alexmill.com/products/phillip-donegal-sweater-in-merino-wool-in-oatmeal",
-      "isLive": true
-    },
-    {
-      "id": "live-alexmill-7935402410043",
-      "name": "Phillip Donegal Sweater in Merino Wool",
-      "brand": "Alex Mill",
-      "origin": "New York, NY",
-      "isCanadian": false,
-      "category": "Knitwear & Sweaters",
-      "styles": [
-        "Smart Casual",
-        "Workwear",
-        "Minimalist"
-      ],
-      "priceCad": 163,
-      "sizes": [
-        "M",
-        "L"
-      ],
-      "defaultSize": "M",
-      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
-      "fabric": "Men's Sweaters",
-      "description": "Donegal sweaters were first made back in the 19th century in County Donegal, Ireland. Some things never go out of style. Details that make a differenc",
-      "image": "https://cdn.shopify.com/s/files/1/0295/5521/files/MW338-2032-DARK-NAVY-83634.jpg?v=1790973286",
-      "brandUrl": "https://www.alexmill.com/products/phillip-donegal-sweater-in-merino-wool-in-dark-navy",
-      "isLive": true
-    },
-    {
-      "id": "live-alexmill-7935402082363",
-      "name": "Phillip Donegal Sweater in Merino Wool",
-      "brand": "Alex Mill",
-      "origin": "New York, NY",
-      "isCanadian": false,
-      "category": "Knitwear & Sweaters",
-      "styles": [
-        "Smart Casual",
-        "Workwear",
-        "Minimalist"
-      ],
-      "priceCad": 163,
-      "sizes": [
-        "M",
-        "L"
-      ],
-      "defaultSize": "M",
-      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
-      "fabric": "Men's Sweaters",
-      "description": "Donegal sweaters were first made back in the 19th century in County Donegal, Ireland. Some things never go out of style. Details that make a differenc",
-      "image": "https://cdn.shopify.com/s/files/1/0295/5521/files/MW338-2032-BOTANIC-GREEN-84171.jpg?v=1790973320",
-      "brandUrl": "https://www.alexmill.com/products/phillip-donegal-sweater-in-merino-wool-in-botanic-green",
       "isLive": true
     },
     {
@@ -26234,56 +25987,6 @@
       "isLive": true
     },
     {
-      "id": "live-imogenewillie-8824973000878",
-      "name": "ribbed sherpa crew in dover",
-      "brand": "imogene + willie",
-      "origin": "Nashville, TN",
-      "isCanadian": false,
-      "category": "Knitwear & Sweaters",
-      "styles": [
-        "Vintage",
-        "Workwear",
-        "Downtown Boy"
-      ],
-      "priceCad": 269,
-      "sizes": [
-        "M",
-        "L"
-      ],
-      "defaultSize": "M",
-      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
-      "fabric": "sweater",
-      "description": "Live listing from imogene + willie (Nashville, TN).",
-      "image": "https://cdn.shopify.com/s/files/1/0117/3112/files/web-sherpa-crew-dover-m_01.jpg?v=1795102393",
-      "brandUrl": "https://imogeneandwillie.com/products/ribbed-sherpa-crew-in-dover-m",
-      "isLive": true
-    },
-    {
-      "id": "live-imogenewillie-8824972312750",
-      "name": "ribbed sherpa crew in fern",
-      "brand": "imogene + willie",
-      "origin": "Nashville, TN",
-      "isCanadian": false,
-      "category": "Knitwear & Sweaters",
-      "styles": [
-        "Vintage",
-        "Workwear",
-        "Downtown Boy"
-      ],
-      "priceCad": 269,
-      "sizes": [
-        "M",
-        "L"
-      ],
-      "defaultSize": "M",
-      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
-      "fabric": "sweater",
-      "description": "Live listing from imogene + willie (Nashville, TN).",
-      "image": "https://cdn.shopify.com/s/files/1/0117/3112/files/web-I_WFW26_764.jpg?v=1795102051",
-      "brandUrl": "https://imogeneandwillie.com/products/ribbed-sherpa-crew-in-fern-m",
-      "isLive": true
-    },
-    {
       "id": "live-imogenewillie-15437804306606",
       "name": "knit waffle henley in slate blue",
       "brand": "imogene + willie",
@@ -27855,31 +27558,6 @@
       "isLive": true
     },
     {
-      "id": "live-percival-16007131726204",
-      "name": "Arlo Long Sleeve Breton T Shirt | Organic Cotton | White Stripe",
-      "brand": "Percival",
-      "origin": "London, UK",
-      "isCanadian": false,
-      "category": "Tees & Henleys",
-      "styles": [
-        "Smart Casual",
-        "Eclectic Grandpa",
-        "Downtown Boy"
-      ],
-      "priceCad": 201,
-      "sizes": [
-        "M",
-        "L"
-      ],
-      "defaultSize": "M",
-      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
-      "fabric": "Jersey",
-      "description": "A Breton, but with a bit of bite. Arlo takes the classic striped tee, gives it a raw hem and organic cotton, then lets the rest of your wardrobe do th",
-      "image": "https://cdn.shopify.com/s/files/1/1479/8488/files/ArloRawHemLongSleeveBretonTShirt_White_PERCIVAL_MENSWEAR13.jpg?v=1785493589",
-      "brandUrl": "https://www.percivalclo.com/products/arlo-raw-hem-long-sleeve-breton-t-shirt-organic-cotton-white-stripe",
-      "isLive": true
-    },
-    {
       "id": "live-percival-16007130775932",
       "name": "Milo Relaxed Barrel Leg Trousers | Cotton | Black",
       "brand": "Percival",
@@ -28274,31 +27952,6 @@
       "description": "Crew neck short sleeve t-shirt Portuguese cotton jersey Jacquard knit multi-tone stripe Dropped shoulders Self fabric bound style rib neckband Side se",
       "image": "https://cdn.shopify.com/s/files/1/0748/5377/7726/files/P6BMA_BROWN_MULTI_01.jpg?v=1792163206",
       "brandUrl": "https://www.youmustcreate.com/products/p6bma20-triple-t-shirt-brown",
-      "isLive": true
-    },
-    {
-      "id": "live-ymc-15987669631360",
-      "name": "Triple Stripe T-Shirt",
-      "brand": "YMC",
-      "origin": "London, UK",
-      "isCanadian": false,
-      "category": "Tees & Henleys",
-      "styles": [
-        "Downtown Boy",
-        "Eclectic Grandpa",
-        "Vintage"
-      ],
-      "priceCad": 228,
-      "sizes": [
-        "M",
-        "L"
-      ],
-      "defaultSize": "M",
-      "fitNote": "M / L relaxed fit check for 6'0\". Size up to L for a baggier drape.",
-      "fabric": "T-Shirts",
-      "description": "Crew neck short sleeve t-shirt Portuguese cotton jersey Jacquard knit multi-tone stripe Dropped shoulders Self fabric bound style rib neckband Side se",
-      "image": "https://cdn.shopify.com/s/files/1/0748/5377/7726/files/P6BMA_BLACK_MULTI_01.jpg?v=1792163210",
-      "brandUrl": "https://www.youmustcreate.com/products/p6bma01-triple-t-shirt-black",
       "isLive": true
     },
     {

@@ -408,10 +408,8 @@ const BRAND_PROFILES = [
   },
 ];
 
-// Expand each brand's core pieces with seasonal fabric/colorway editions so the catalog offers 350+ distinct pieces
 const SEASONAL_VARIATIONS = [
   { suffix: '', priceDelta: 0 },
-  { suffix: ' (Archive Wash)', priceDelta: -10 },
 ];
 
 function buildCatalog() {

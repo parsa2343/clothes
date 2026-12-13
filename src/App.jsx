@@ -149,11 +149,16 @@ export default function App() {
   );
 
   const rawCatalog = useMemo(() => {
-    const merged = [...customItems, ...liveItems, ...CATALOG];
+    const liveBrands = new Set(liveItems.map((i) => i.brand));
+    const fallbackOnly = CATALOG.filter((i) => !liveBrands.has(i.brand));
+    const merged = [...customItems, ...liveItems, ...fallbackOnly];
     const seenIds = new Set();
+    const seenNames = new Set();
     return merged.filter((item) => {
-      if (seenIds.has(item.id)) return false;
+      const nameKey = `${item.brand.toLowerCase()}::${item.name.toLowerCase().replace(/\s+/g, ' ').trim()}`;
+      if (seenIds.has(item.id) || seenNames.has(nameKey)) return false;
       seenIds.add(item.id);
+      seenNames.add(nameKey);
       return true;
     });
   }, [customItems, liveItems]);
