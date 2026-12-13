@@ -1,9 +1,11 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import {
   Bookmark,
+  Camera,
   Download,
   ExternalLink,
   EyeOff,
+  FilterX,
   Grid,
   Heart,
   Layers,
@@ -19,9 +21,11 @@ import { CATALOG, CATEGORIES, PRICE_CAPS, STYLES } from './data/catalog';
 import SwipeCard from './components/SwipeCard';
 import BagDrawer from './components/BagDrawer';
 import DiscoverModal from './components/DiscoverModal';
+import RemoveSimilarModal from './components/RemoveSimilarModal';
+import InspoView from './components/InspoView';
 
 export default function App() {
-  const [view, setView] = useState('swipe'); // 'swipe' | 'saved' | 'catalog'
+  const [view, setView] = useState('swipe'); // 'swipe' | 'inspo' | 'saved' | 'catalog'
   const [category, setCategory] = useState('All');
   const [styleFilter, setStyleFilter] = useState('All');
   const [brandFilter, setBrandFilter] = useState('All');
@@ -29,6 +33,15 @@ export default function App() {
   const [canadianOnly, setCanadianOnly] = useState(false);
   const [catalogLimit, setCatalogLimit] = useState(24);
   const [shuffleTick, setShuffleTick] = useState(0);
+  const [isRemoveSimilarOpen, setIsRemoveSimilarOpen] = useState(false);
+
+  const [passStats, setPassStats] = useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem('atelier_pass_stats') || '{"brands":{},"categories":{}}');
+    } catch {
+      return { brands: {}, categories: {} };
+    }
+  });
 
   const [mutedBrands, setMutedBrands] = useState(() => {
     try {
@@ -63,6 +76,10 @@ export default function App() {
   const [toast, setToast] = useState(null);
   const [installPrompt, setInstallPrompt] = useState(null);
   const [isStandalone, setIsStandalone] = useState(false);
+
+  useEffect(() => {
+    localStorage.setItem('atelier_pass_stats', JSON.stringify(passStats));
+  }, [passStats]);
 
   useEffect(() => {
     localStorage.setItem('atelier_muted_brands', JSON.stringify(mutedBrands));
@@ -210,19 +227,10 @@ export default function App() {
     return copy;
   }, [allCatalog, category, styleFilter, brandFilter, maxPrice, canadianOnly, shuffleTick, styleAffinity]);
 
-  const swipeDeck = useMemo(() => {
-    const seen = new Set([...savedIds, ...passedIds]);
-    return filteredCatalog.filter((item) => !seen.has(item.id));
-  }, [filteredCatalog, savedIds, passedIds]);
-
-  const activeCard = swipeDeck[0] || null;
-  const nextCard = swipeDeck[1] || null;
-
   const savedItems = useMemo(() => {
     return allCatalog.filter((item) => savedIds.includes(item.id));
   }, [allCatalog, savedIds]);
 
-  // Group saved items by brand for the Saved view
   const savedByBrand = useMemo(() => {
     return Object.values(
       savedItems.reduce((acc, item) => {
@@ -243,6 +251,38 @@ export default function App() {
     ).sort((a, b) => Number(b.isCanadian) - Number(a.isCanadian));
   }, [savedItems]);
 
+  const savedBrandSet = useMemo(() => new Set(savedItems.map((i) => i.brand)), [savedItems]);
+  const savedCategorySet = useMemo(() => new Set(savedItems.map((i) => i.category)), [savedItems]);
+
+  const autoPausedBrands = useMemo(() => {
+    const paused = new Set();
+    for (const [b, count] of Object.entries(passStats.brands || {})) {
+      if (count >= 4 && !savedBrandSet.has(b)) paused.add(b);
+    }
+    return paused;
+  }, [passStats, savedBrandSet]);
+
+  const autoPausedCategories = useMemo(() => {
+    const paused = new Set();
+    for (const [c, count] of Object.entries(passStats.categories || {})) {
+      if (count >= 6 && !savedCategorySet.has(c)) paused.add(c);
+    }
+    return paused;
+  }, [passStats, savedCategorySet]);
+
+  const swipeDeck = useMemo(() => {
+    const seen = new Set([...savedIds, ...passedIds]);
+    return filteredCatalog.filter((item) => {
+      if (seen.has(item.id)) return false;
+      if (brandFilter === 'All' && autoPausedBrands.has(item.brand)) return false;
+      if (category === 'All' && autoPausedCategories.has(item.category)) return false;
+      return true;
+    });
+  }, [filteredCatalog, savedIds, passedIds, brandFilter, category, autoPausedBrands, autoPausedCategories]);
+
+  const activeCard = swipeDeck[0] || null;
+  const nextCard = swipeDeck[1] || null;
+
   const handleSwipe = useCallback(
     (action, item) => {
       if (!item) return;
@@ -252,9 +292,19 @@ export default function App() {
         showToast(`Saved under ${item.brand}`);
       } else {
         setPassedIds((prev) => (prev.includes(item.id) ? prev : [...prev, item.id]));
+        setPassStats((prev) => {
+          const nextBrands = { ...prev.brands, [item.brand]: (prev.brands?.[item.brand] || 0) + 1 };
+          const nextCats = { ...prev.categories, [item.category]: (prev.categories?.[item.category] || 0) + 1 };
+          if (nextBrands[item.brand] === 4 && !savedBrandSet.has(item.brand)) {
+            showToast(`Paused ${item.brand} after repeated passes`);
+          } else if (nextCats[item.category] === 6 && !savedCategorySet.has(item.category)) {
+            showToast(`Paused ${item.category} after repeated passes`);
+          }
+          return { brands: nextBrands, categories: nextCats };
+        });
       }
     },
-    [showToast]
+    [showToast, savedBrandSet, savedCategorySet]
   );
 
   const handleUndo = useCallback(() => {
@@ -271,7 +321,8 @@ export default function App() {
   const handleResetDeck = () => {
     setPassedIds([]);
     setHistory([]);
-    showToast('Deck refreshed with your filters');
+    setPassStats({ brands: {}, categories: {} });
+    showToast('Deck & pass preferences refreshed');
   };
 
   const getSizeForItem = (item) => selectedSize[item.id] || item.defaultSize;
@@ -335,6 +386,15 @@ export default function App() {
             >
               <Layers size={15} />
               Swipe
+            </button>
+            <button
+              type="button"
+              id="nav-inspo"
+              className={`nav-tab desktop-only-tab ${view === 'inspo' ? 'active' : ''}`}
+              onClick={() => setView('inspo')}
+            >
+              <Camera size={15} />
+              Inspo
             </button>
             <button
               type="button"
@@ -554,6 +614,18 @@ export default function App() {
 
                     <button
                       type="button"
+                      id="btn-remove-similar"
+                      className="ctrl-btn sm"
+                      style={{ color: 'var(--maple)', borderColor: 'rgba(158, 59, 43, 0.3)' }}
+                      onClick={() => setIsRemoveSimilarOpen(true)}
+                      title="Remove all similar pieces"
+                      aria-label="Remove all similar pieces"
+                    >
+                      <FilterX size={18} />
+                    </button>
+
+                    <button
+                      type="button"
                       id="btn-quick-bag"
                       className="ctrl-btn bag"
                       onClick={() => handleSaveAndOpenCart(activeCard)}
@@ -661,6 +733,13 @@ export default function App() {
                   <button
                     type="button"
                     className="btn-outline"
+                    onClick={() => setIsRemoveSimilarOpen(true)}
+                  >
+                    <FilterX size={14} /> Remove All Similar...
+                  </button>
+                  <button
+                    type="button"
+                    className="btn-outline"
                     style={{ color: 'var(--maple)', borderColor: 'rgba(158, 59, 43, 0.28)' }}
                     onClick={() => toggleMuteBrand(activeCard.brand)}
                   >
@@ -670,6 +749,20 @@ export default function App() {
               </aside>
             )}
           </section>
+        )}
+
+        {/* INSPO VIEW */}
+        {view === 'inspo' && (
+          <InspoView
+            allCatalog={allCatalog}
+            savedIds={savedIds}
+            getSizeForItem={getSizeForItem}
+            onToggleSave={(id) =>
+              setSavedIds((prev) =>
+                prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]
+              )
+            }
+          />
         )}
 
         {/* SAVED VIEW — CATEGORIZED BY BRAND */}
@@ -952,6 +1045,14 @@ export default function App() {
         </button>
         <button
           type="button"
+          className={`mobile-nav-btn ${view === 'inspo' ? 'active' : ''}`}
+          onClick={() => setView('inspo')}
+        >
+          <Camera size={18} />
+          <span>Inspo</span>
+        </button>
+        <button
+          type="button"
           className={`mobile-nav-btn ${view === 'saved' ? 'active' : ''}`}
           onClick={() => setView('saved')}
         >
@@ -985,6 +1086,17 @@ export default function App() {
         getSizeForItem={getSizeForItem}
         onRemoveSaved={(id) => setSavedIds((prev) => prev.filter((x) => x !== id))}
         onClearSaved={() => setSavedIds([])}
+      />
+
+      <RemoveSimilarModal
+        isOpen={isRemoveSimilarOpen}
+        onClose={() => setIsRemoveSimilarOpen(false)}
+        anchorItem={activeCard}
+        deckItems={swipeDeck}
+        onConfirmRemove={(idsToRemove) => {
+          setPassedIds((prev) => Array.from(new Set([...prev, ...idsToRemove])));
+          showToast(`Removed ${idsToRemove.length} similar pieces from deck`);
+        }}
       />
 
       <DiscoverModal
