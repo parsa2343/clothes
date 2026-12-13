@@ -150,5 +150,85 @@
     "isCanadian": false,
     "currency": "USD",
     "styles": ["Workwear", "Vintage", "Minimalist"]
+  },
+  {
+    "brand": "Alex Mill",
+    "domain": "www.alexmill.com",
+    "origin": "New York, NY",
+    "isCanadian": false,
+    "currency": "USD",
+    "styles": ["Smart Casual", "Workwear", "Minimalist"]
+  },
+  {
+    "brand": "Wythe New York",
+    "domain": "wythenewyork.com",
+    "origin": "New York, NY",
+    "isCanadian": false,
+    "currency": "USD",
+    "styles": ["Vintage", "Workwear", "Eclectic Grandpa"]
+  },
+  {
+    "brand": "Taylor Stitch",
+    "domain": "www.taylorstitch.com",
+    "origin": "San Francisco, CA",
+    "isCanadian": false,
+    "currency": "USD",
+    "styles": ["Workwear", "Smart Casual", "Vintage"]
+  },
+  {
+    "brand": "3sixteen",
+    "domain": "www.3sixteen.com",
+    "origin": "New York, NY",
+    "isCanadian": false,
+    "currency": "USD",
+    "styles": ["Workwear", "Downtown Boy", "Minimalist"]
+  },
+  {
+    "brand": "Knickerbocker",
+    "domain": "knickerbocker.nyc",
+    "origin": "New York, NY",
+    "isCanadian": false,
+    "currency": "USD",
+    "styles": ["Downtown Boy", "Vintage", "Smart Casual"]
+  },
+  {
+    "brand": "imogene + willie",
+    "domain": "imogeneandwillie.com",
+    "origin": "Nashville, TN",
+    "isCanadian": false,
+    "currency": "USD",
+    "styles": ["Vintage", "Workwear", "Downtown Boy"]
+  },
+  {
+    "brand": "Gitman Vintage",
+    "domain": "gitmanvintage.com",
+    "origin": "Ashland, PA",
+    "isCanadian": false,
+    "currency": "USD",
+    "styles": ["Smart Casual", "Dark Academia", "Eclectic Grandpa"]
+  },
+  {
+    "brand": "Percival",
+    "domain": "www.percivalclo.com",
+    "origin": "London, UK",
+    "isCanadian": false,
+    "currency": "GBP",
+    "styles": ["Smart Casual", "Eclectic Grandpa", "Downtown Boy"]
+  },
+  {
+    "brand": "Folk",
+    "domain": "www.folkclothing.com",
+    "origin": "London, UK",
+    "isCanadian": false,
+    "currency": "GBP",
+    "styles": ["Minimalist", "Smart Casual", "Dark Academia"]
+  },
+  {
+    "brand": "YMC",
+    "domain": "www.youmustcreate.com",
+    "origin": "London, UK",
+    "isCanadian": false,
+    "currency": "GBP",
+    "styles": ["Downtown Boy", "Eclectic Grandpa", "Vintage"]
   }
 ]
